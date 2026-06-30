@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Professional CA Website</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#e9c349",
+                        "background": "#f8f9fa",
+                        "surface-bright": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#001c3a",
+                        "on-primary-fixed-variant": "#2f486a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "outline": "#74777f",
+                        "primary-fixed-dim": "#afc8f0",
+                        "inverse-primary": "#afc8f0",
+                        "surface-container": "#edeeef",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#040606",
+                        "primary-fixed": "#d4e3ff",
+                        "on-primary-container": "#6f88ad",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffe088",
+                        "on-surface-variant": "#43474e",
+                        "surface-tint": "#476083",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-container": "#fed65b",
+                        "tertiary-container": "#1d1f1f",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-dim": "#d9dadb",
+                        "secondary": "#735c00",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary-container": "#745c00",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-tertiary-container": "#858687",
+                        "outline-variant": "#c4c6cf",
+                        "error": "#ba1a1a",
+                        "on-surface": "#191c1d",
+                        "surface-container-high": "#e7e8e9",
+                        "on-background": "#191c1d",
+                        "primary-container": "#001f3f",
+                        "on-primary": "#ffffff",
+                        "primary": "#000613",
+                        "on-secondary-fixed": "#241a00",
+                        "on-secondary-fixed-variant": "#574500",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "inverse-surface": "#2e3132",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "section-gap": "120px",
+                        "container-max": "1280px",
+                        "gutter": "32px",
+                        "margin-mobile": "20px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-md": ["Inter"],
+                        "caption": ["Inter"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 1);
+            transform: translateY(-8px);
+            box-shadow: 0px 4px 20px rgba(0, 31, 63, 0.08);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .timeline-dot::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            height: 100%;
+            background: #d4e3ff;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-white/70 backdrop-blur-xl shadow-sm">
+<nav class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto py-4">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">Professional CA Website</div>
+<button id="mobile-menu-btn" class="lg:hidden text-primary text-2xl cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div id="nav-menu" class="hidden lg:flex items-center gap-8 absolute lg:static top-16 left-0 right-0 bg-white/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none flex-col lg:flex-row p-6 lg:p-0 shadow-lg lg:shadow-none z-40">
+<a class="text-primary hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="index.html">Home</a>
+<a class="text-secondary-fixed-dim font-bold border-b-2 border-secondary-fixed-dim pb-1 font-label-md text-label-md" href="about.html">About</a>
+<a class="text-primary hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="services.html">Services</a>
+<a class="text-primary hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="testimonials.html">Testimonials</a>
+<a class="text-primary hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="pricing.html">Pricing</a>
+<a class="text-primary hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="blog.html">Blog</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block text-primary font-label-md text-label-md hover:text-secondary-fixed-dim">Client Login</button>
+<button class="bg-primary-container text-on-primary px-6 py-2 rounded-lg font-label-md text-label-md hover:bg-secondary-fixed-dim hover:text-primary transition-all duration-200 active:scale-95">Book Consultation</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section & Breadcrumbs -->
+<section class="relative pt-24 pb-12 overflow-hidden bg-surface-bright">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<nav aria-label="Breadcrumb" class="flex mb-8 text-caption text-on-surface-variant font-label-md">
+<ol class="inline-flex items-center space-x-1 md:space-x-3">
+<li class="inline-flex items-center">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+</li>
+<li>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[14px] mx-1">chevron_right</span>
+<span class="ml-1 font-bold text-primary">About Us</span>
+</div>
+</li>
+</ol>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div>
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Excellence in Fiscal Management</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+                            For over three decades, we have provided precision-engineered financial solutions to global corporations and high-net-worth individuals.
+                        </p>
+</div>
+<div class="relative">
+<div class="aspect-[4/3] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="A professional architectural photograph of a modern, luxury high-rise office building with sleek glass windows reflecting a sunset. The lighting is warm and golden, creating a prestigious and authoritative atmosphere. The composition is angled upwards to emphasize growth and success, set against a deep navy blue sky background to match the professional brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7VPbmgmtIEamVbYZnsSmrzrmv5lfM0jnCeeVOSK1VUdSj_-p7vSXS8YyzFgvCiBbAG71cWxMoocMXqhrpvbgT-HjSx4O0Y-TgJJqop_7aEDbhPWfhksEjEklcSuKvPz-LWJi4c6bh1v2kBj1WbyaFv19jL_txDJQyHxAAT-3jWdShDX5UlwlEhsJvirN-4lLFlLo43nEQGQUVymiGS-j6QWeZVH6s-QYdb5tiQtrVe7jkc9Bs1NjRPd2xV9kFv74iCEjIcw1JNhJM"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Introduction -->
+<section class="py-section-gap bg-white">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5">
+<span class="font-label-md text-secondary uppercase tracking-widest mb-4 block">Our Heritage</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Legacy of Trust and Precision</h2>
+</div>
+<div class="md:col-span-7">
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                            Founded in 1992, Professional CA Website began with a single mission: to redefine the standards of chartered accountancy through absolute transparency and technological innovation. Today, we stand as a beacon of reliability for over 500 corporate clients across three continents.
+                        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            Our methodology integrates traditional wisdom with modern algorithmic precision, ensuring that our clients are not just compliant, but strategically positioned for exponential growth.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision - Bento Style -->
+<section class="py-section-gap bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="glass-card p-12 rounded-xl flex flex-col justify-between h-full">
+<div>
+<span class="material-symbols-outlined text-secondary-fixed-dim text-4xl mb-6" style="font-variation-settings: 'FILL' 1;">flag</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Our Mission</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                To empower global enterprises with actionable financial intelligence, fostering a culture of fiscal responsibility and sustainable prosperity through expert auditing and taxation services.
+                            </p>
+</div>
+</div>
+<div class="glass-card p-12 rounded-xl flex flex-col justify-between h-full">
+<div>
+<span class="material-symbols-outlined text-secondary-fixed-dim text-4xl mb-6" style="font-variation-settings: 'FILL' 1;">visibility</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Our Vision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                To be the world's most trusted partner in financial strategy, setting the benchmark for precision, integrity, and innovative stewardship in the global accounting landscape.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values -->
+<section class="py-section-gap bg-white">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center mb-16">
+<span class="font-label-md text-secondary uppercase tracking-widest mb-4 block">The Pillars</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Our Core Values</h2>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Value Item -->
+<div class="group text-center">
+<div class="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-full bg-primary-container text-secondary-fixed-dim transition-transform duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Integrity</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Upholding the highest moral standards in every transaction.</p>
+</div>
+<!-- Value Item -->
+<div class="group text-center">
+<div class="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-full bg-primary-container text-secondary-fixed-dim transition-transform duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl">insights</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Innovation</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Leveraging cutting-edge tech for financial clarity.</p>
+</div>
+<!-- Value Item -->
+<div class="group text-center">
+<div class="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-full bg-primary-container text-secondary-fixed-dim transition-transform duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Collaboration</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Partnering with clients as an extension of their team.</p>
+</div>
+<!-- Value Item -->
+<div class="group text-center">
+<div class="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-full bg-primary-container text-secondary-fixed-dim transition-transform duration-300 group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Precision</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Meticulous attention to detail in every calculation.</p>
+</div>
+</div>
+</section>
+<!-- Achievements Timeline -->
+<section class="py-section-gap bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary">Our Journey</h2>
+</div>
+<div class="relative space-y-12">
+<!-- Timeline Item -->
+<div class="flex flex-col md:flex-row items-center gap-8 relative">
+<div class="w-full md:w-1/2 md:text-right">
+<span class="font-headline-sm text-headline-sm text-secondary block mb-2">1992</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Inception</h4>
+<p class="text-on-surface-variant">Established with a vision for ethical auditing.</p>
+</div>
+<div class="hidden md:flex w-12 h-12 rounded-full bg-primary-container items-center justify-center text-secondary-fixed-dim timeline-dot relative shrink-0">
+<span class="material-symbols-outlined text-sm">circle</span>
+</div>
+<div class="w-full md:w-1/2"></div>
+</div>
+<!-- Timeline Item -->
+<div class="flex flex-col md:flex-row-reverse items-center gap-8 relative">
+<div class="w-full md:w-1/2">
+<span class="font-headline-sm text-headline-sm text-secondary block mb-2">2008</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Global Expansion</h4>
+<p class="text-on-surface-variant">Opened offices in London and Singapore.</p>
+</div>
+<div class="hidden md:flex w-12 h-12 rounded-full bg-primary-container items-center justify-center text-secondary-fixed-dim timeline-dot relative shrink-0">
+<span class="material-symbols-outlined text-sm">circle</span>
+</div>
+<div class="w-full md:w-1/2"></div>
+</div>
+<!-- Timeline Item -->
+<div class="flex flex-col md:flex-row items-center gap-8 relative">
+<div class="w-full md:w-1/2 md:text-right">
+<span class="font-headline-sm text-headline-sm text-secondary block mb-2">2024</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Digital Transformation</h4>
+<p class="text-on-surface-variant">Launched AI-driven taxation monitoring platform.</p>
+</div>
+<div class="hidden md:flex w-12 h-12 rounded-full bg-primary-container items-center justify-center text-secondary-fixed-dim timeline-dot relative shrink-0">
+<span class="material-symbols-outlined text-sm">circle</span>
+</div>
+<div class="w-full md:w-1/2"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Meet Our Team -->
+<section class="py-section-gap bg-white">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-16">
+<div class="max-w-xl">
+<span class="font-label-md text-secondary uppercase tracking-widest mb-4 block">The Experts</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Leadership Team</h2>
+</div>
+<div class="hidden md:block">
+<button class="border border-secondary-fixed-dim text-secondary px-8 py-3 rounded hover:bg-secondary-fixed-dim/10 transition-colors">Join Our Team</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Team Member -->
+<div class="group">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a senior executive male in his 50s, wearing a tailored navy blue suit and a crisp white shirt. He has a confident yet approachable expression, set against a minimalist light grey studio background. The lighting is soft and professional, emphasizing wisdom and leadership for a high-end financial firm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNSKxonh1I8xqxIbUCU3jSZyMnoLSv4A_9GmLVaTA2cRed-_M-EFtRLiINSVXmglr29VnMGa05SdXwr5_iWq80yaq3ilIsXWoIqU1gmrchrIETwlRCbcCptsHJf8FE6bfxlVhXxN8d2P7J0j0Mu8zfI8CPH9NwsD4gpVb61vmYkTjyY_9ldAGifFJBRmiZIPQufQ_Jiw3unMg-aPqpDGkz6azDYwqGIvBPp90JJwY3pd4TVdZH5NjNW2aNx4NSlJghWeQcc87qsrin"/>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-primary">Arthur J. Sterling</h5>
+<p class="font-label-md text-on-surface-variant">Managing Director</p>
+</div>
+<!-- Team Member -->
+<div class="group">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="A high-end professional headshot of a middle-aged female executive with a friendly, intelligent smile. She is wearing an elegant charcoal grey blazer and gold minimalist jewelry. The setting is a clean, modern corporate environment with soft, out-of-focus window light. The photograph conveys professionalism, trustworthiness, and sophisticated expertise in finance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhhasfXKm29lrGB8h1MWwI_nmsn84OJ0ijhE7HQEui8T7uTdCqQGKkDjhyG5AtGvxthFZqTjbjDOLVAiIJYbf6YK6XoaTejt7MMTCEGk-0ins1si5wwFmJXSgNPIK3ubN3QxL1xOh9MoJE7on0ugwRyFNdXzdSzRaOY9u5Z6n5lsaMq1KyaTXgkxCHzQq_5dmYGG3Rape7BX-eHM_cDPk3bBDFiyPBTV8dV0pqsF25U47Dr9gu1uMA96iYLlzCwKestwTU2wtEx4D1"/>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-primary">Eleanor Vance</h5>
+<p class="font-label-md text-on-surface-variant">Head of Taxation</p>
+</div>
+<!-- Team Member -->
+<div class="group">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="A portrait of a sharp, young professional male in his 30s, exuding confidence and technological savvy. He is wearing a modern slim-fit suit in deep navy. The background is a blurred office with subtle warm lighting. The image style is editorial and clean, reflecting a modern approach to chartered accountancy and digital financial management." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgMC811COwPZ6hTWG9noI_BNgAMcxPNmeJygZOo_qgdr729EzKyJ_AckOU2xAkJZHX09U5w8cmGF8qe3YLwU6TUCYGCo7MJ0EUDZEmVKdtIPq11CQvZIyR_PN5xuwsSPeoaIgadG3hoHOWI5Tvl5qkp1Ld4Bz_LF0JTpbVIHaW4huF21VX6tAF8hPPjf2xnT7lbdaxGFU7cmIo-niIxoktALswdg0rELyd0r-W4KAf5MKXHRP2NC-X86Vt3tJDEewnrsg1UVafaEBP"/>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-primary">Marcus Thorne</h5>
+<p class="font-label-md text-on-surface-variant">Chief Audit Officer</p>
+</div>
+<!-- Team Member -->
+<div class="group">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6 grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of an experienced female financial advisor with silver-toned hair, wearing a high-quality cream silk blouse and a gold necklace. She has a serene and authoritative gaze. The background is a solid deep navy blue, perfectly matching the brand colors and creating a sense of luxury, experience, and absolute financial security." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyjcqLrk54fPdEKiMoNtlTin9zcUM-bx4QWF2408bAR813mikTbE8adY1f4ao7CyaeKMkZFty1Geaqj1lax4B2WdBbVAi_UknsfESqU9ST9nyjlB_3u5to12IRF2mZ175Y7mAqv6wenIskFKqBrkx39yak56A-Abi9Ji65zkqTgENzRYi8K8J010A-r2ngfKm4nSp12hECTGF4se_vn-4fcAwYAWZ7m_2OJqeurT9shjQYncSC5um02r82N4kz9wQsei7qLK8aKYRt"/>
+</div>
+<h5 class="font-headline-sm text-headline-sm text-primary">Dr. Sarah Cohen</h5>
+<p class="font-label-md text-on-surface-variant">Lead Consultant</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Certificates Slider Placeholder -->
+<section class="py-section-gap bg-primary-container text-on-primary overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-secondary-fixed">Global Accreditations</h2>
+</div>
+<div class="flex gap-12 animate-scroll whitespace-nowrap px-margin-desktop">
+<div class="flex-none w-64 h-40 glass-card flex items-center justify-center p-8">
+<span class="material-symbols-outlined text-5xl">verified</span>
+<span class="ml-4 font-label-md">ISO 9001:2015</span>
+</div>
+<div class="flex-none w-64 h-40 glass-card flex items-center justify-center p-8">
+<span class="material-symbols-outlined text-5xl">workspace_premium</span>
+<span class="ml-4 font-label-md">AICPA Certified</span>
+</div>
+<div class="flex-none w-64 h-40 glass-card flex items-center justify-center p-8">
+<span class="material-symbols-outlined text-5xl">shield</span>
+<span class="ml-4 font-label-md">GDPR Compliant</span>
+</div>
+<div class="flex-none w-64 h-40 glass-card flex items-center justify-center p-8">
+<span class="material-symbols-outlined text-5xl">military_tech</span>
+<span class="ml-4 font-label-md">Top Tier Firm 2023</span>
+</div>
+<div class="flex-none w-64 h-40 glass-card flex items-center justify-center p-8">
+<span class="material-symbols-outlined text-5xl">gavel</span>
+<span class="ml-4 font-label-md">ICAEW Gold</span>
+</div>
+</div>
+<style>
+                @keyframes scroll {
+                    0% { transform: translateX(0); }
+                    100% { transform: translateX(-50%); }
+                }
+                .animate-scroll {
+                    animation: scroll 30s linear infinite;
+                    display: flex;
+                    width: max-content;
+                }
+            </style>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap bg-white relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center relative z-10">
+<h2 class="font-display-lg text-display-lg text-primary mb-8">Ready to Secure Your Financial Future?</h2>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-primary-container text-on-primary px-10 py-4 rounded-lg font-label-md text-label-md hover:bg-secondary-fixed-dim hover:text-primary transition-all duration-300 transform hover:-translate-y-1">Book a Consultation</button>
+<button class="border-2 border-secondary-fixed-dim text-primary px-10 py-4 rounded-lg font-label-md text-label-md hover:bg-secondary-fixed-dim/10 transition-all duration-300 transform hover:-translate-y-1">View Case Studies</button>
+</div>
+</div>
+<!-- Background Decorative Elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-fixed-dim/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-primary-fixed-dim/5 rounded-full blur-3xl -ml-48 -mb-48"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-fixed full-width pt-section-gap pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div>
+<div class="font-headline-md text-headline-md text-secondary-fixed mb-6">Professional CA Website</div>
+<p class="font-body-md text-body-md text-on-primary/80 mb-6">Leading the way in professional financial consultancy and ethical auditing for three decades.</p>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Quick Links</h4>
+<ul class="space-y-4 font-body-md text-body-md text-on-primary/80">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Home</a></li>
+<li><a class="text-secondary-fixed" href="#">About Us</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Our Team</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Latest News</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Services</h4>
+<ul class="space-y-4 font-body-md text-body-md text-on-primary/80">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Tax Advisory</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Corporate Audit</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Wealth Management</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Filing Services</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Newsletter</h4>
+<p class="font-body-md text-body-md text-on-primary/80 mb-4">Subscribe for monthly fiscal updates.</p>
+<div class="flex">
+<input class="bg-white/10 border-none rounded-l-lg px-4 py-2 w-full text-white placeholder:text-white/40 focus:ring-1 focus:ring-secondary-fixed" placeholder="Email Address" type="email"/>
+<button class="bg-secondary-fixed-dim text-primary px-4 py-2 rounded-r-lg hover:bg-secondary-fixed transition-colors">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-section-gap pt-8 border-t border-on-primary/10 px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center text-on-primary/60 font-caption text-caption">
+<p>© 2024 Professional CA Website. Developed by Vinay Sahu.</p>
+<div class="flex gap-8 mt-4 md:mt-0">
+<a class="hover:text-secondary-fixed" href="#">Privacy Policy</a>
+<a class="hover:text-secondary-fixed" href="#">Terms of Service</a>
+<a class="hover:text-secondary-fixed" href="#">Sitemap</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and subtle effects
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when a link is clicked
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body></html>

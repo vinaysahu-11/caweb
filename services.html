@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Professional CA Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#e9c349",
+                    "background": "#f8f9fa",
+                    "surface-bright": "#f8f9fa",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#001c3a",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "outline": "#74777f",
+                    "primary-fixed-dim": "#afc8f0",
+                    "inverse-primary": "#afc8f0",
+                    "surface-container": "#edeeef",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#040606",
+                    "primary-fixed": "#d4e3ff",
+                    "on-primary-container": "#6f88ad",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#ffe088",
+                    "on-surface-variant": "#43474e",
+                    "surface-tint": "#476083",
+                    "tertiary-fixed": "#e2e2e2",
+                    "secondary-container": "#fed65b",
+                    "tertiary-container": "#1d1f1f",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-dim": "#d9dadb",
+                    "secondary": "#735c00",
+                    "surface-variant": "#e1e3e4",
+                    "on-secondary-container": "#745c00",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-tertiary-container": "#858687",
+                    "outline-variant": "#c4c6cf",
+                    "error": "#ba1a1a",
+                    "on-surface": "#191c1d",
+                    "surface-container-high": "#e7e8e9",
+                    "on-background": "#191c1d",
+                    "primary-container": "#001f3f",
+                    "on-primary": "#ffffff",
+                    "primary": "#000613",
+                    "on-secondary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "inverse-surface": "#2e3132",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "section-gap": "120px",
+                    "container-max": "1280px",
+                    "gutter": "32px",
+                    "margin-mobile": "20px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 1);
+            transform: translateY(-8px);
+            box-shadow: 0px 20px 40px rgba(0, 31, 63, 0.08);
+        }
+        .search-focus:focus-within {
+            box-shadow: 0 0 0 2px #d4af37;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+        }
+        .accordion-active .accordion-content {
+            max-height: 500px;
+        }
+        .accordion-active .rotate-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="bg-white/70 backdrop-blur-xl dark:bg-primary-container/70 shadow-sm dark:shadow-none docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto py-4">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed">
+                Professional CA Website
+            </div>
+<button id="mobile-menu-btn" class="lg:hidden text-primary text-2xl cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div id="nav-menu" class="hidden lg:flex items-center space-x-8 absolute lg:static top-16 left-0 right-0 bg-white/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none flex-col lg:flex-row p-6 lg:p-0 shadow-lg lg:shadow-none z-40">
+<a class="text-primary dark:text-primary-fixed-dim hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="index.html">Home</a>
+<a class="text-primary dark:text-primary-fixed-dim hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="about.html">About</a>
+<a class="text-secondary-fixed-dim font-bold border-b-2 border-secondary-fixed-dim pb-1 font-label-md text-label-md" href="services.html">Services</a>
+<a class="text-primary dark:text-primary-fixed-dim hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="testimonials.html">Testimonials</a>
+<a class="text-primary dark:text-primary-fixed-dim hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="pricing.html">Pricing</a>
+<a class="text-primary dark:text-primary-fixed-dim hover:text-secondary-fixed-dim transition-colors duration-200 font-label-md text-label-md" href="blog.html">Blog</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="hidden lg:block font-label-md text-label-md text-primary hover:text-secondary transition-colors">Client Login</button>
+<button class="bg-primary-container text-on-primary px-6 py-2 rounded-lg font-label-md text-label-md active:scale-95 transition-transform duration-200">
+                    Book Consultation
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-24 pb-16 px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="absolute top-0 right-0 -z-10 w-1/2 h-full opacity-10">
+
+</div>
+<div class="max-w-3xl">
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-xs font-bold tracking-widest uppercase rounded-sm mb-6">Expert Advisory</span>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-6">Our Financial &amp; Strategic Services</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">Precision in compliance, foresight in strategy. We provide comprehensive accounting and legal services designed for the modern enterprise.</p>
+<!-- Search Bar Component -->
+<div class="relative max-w-xl group">
+<div class="flex items-center bg-white border border-outline-variant rounded-xl px-6 py-4 transition-all duration-300 search-focus focus-within:border-secondary">
+<span class="material-symbols-outlined text-outline mr-4" data-icon="search">search</span>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-body-md font-body-md placeholder:text-outline-variant" id="serviceSearch" placeholder="Search for services (e.g. Tax, Audit, GST...)" type="text"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Services Grid -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="servicesGrid">
+<!-- Income Tax Card -->
+<div class="glass-card p-8 rounded-xl flex flex-col h-full" data-category="Income Tax">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="account_balance">account_balance</span>
+</div>
+<span class="text-[10px] font-bold tracking-tighter uppercase text-outline">TAX ADVISORY</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Income Tax</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">Strategic tax planning and compliance for individuals and corporations to maximize efficiency and minimize liability.</p>
+<div class="accordion-item">
+<button class="accordion-trigger w-full flex justify-between items-center py-3 border-t border-outline-variant/30 text-primary font-label-md text-label-md" onclick="toggleAccordion(this)">
+                        Detailed Scope
+                        <span class="material-symbols-outlined rotate-icon transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<ul class="space-y-2 py-4 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+<li>Tax Audit &amp; Return Filing</li>
+<li>TDS/TCS Compliance</li>
+<li>Representations &amp; Appeals</li>
+<li>International Tax Planning</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- GST Card -->
+<div class="glass-card p-8 rounded-xl flex flex-col h-full" data-category="GST">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="receipt_long">receipt_long</span>
+</div>
+<span class="text-[10px] font-bold tracking-tighter uppercase text-outline">COMPLIANCE</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">GST Services</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">End-to-end GST management including registration, return filing, and legal advisory for complex indirect tax scenarios.</p>
+<div class="accordion-item">
+<button class="accordion-trigger w-full flex justify-between items-center py-3 border-t border-outline-variant/30 text-primary font-label-md text-label-md" onclick="toggleAccordion(this)">
+                        Detailed Scope
+                        <span class="material-symbols-outlined rotate-icon transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<ul class="space-y-2 py-4 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+<li>Monthly/Annual Filings</li>
+<li>Input Tax Credit Reconciliation</li>
+<li>GST Departmental Audits</li>
+<li>Anti-Profiteering Advisory</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Business Registration -->
+<div class="glass-card p-8 rounded-xl flex flex-col h-full" data-category="Business Registration">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="domain">domain</span>
+</div>
+<span class="text-[10px] font-bold tracking-tighter uppercase text-outline">LEGAL</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Business Registration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">Seamless formation of companies, LLPs, and partnership firms with complete regulatory documentation.</p>
+<div class="accordion-item">
+<button class="accordion-trigger w-full flex justify-between items-center py-3 border-t border-outline-variant/30 text-primary font-label-md text-label-md" onclick="toggleAccordion(this)">
+                        Detailed Scope
+                        <span class="material-symbols-outlined rotate-icon transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<ul class="space-y-2 py-4 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+<li>Private Limited Incorporation</li>
+<li>LLP &amp; MSME Registration</li>
+<li>Startup India Recognition</li>
+<li>Intellectual Property (TM)</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Audit & Assurance -->
+<div class="glass-card p-8 rounded-xl flex flex-col h-full" data-category="Audit">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="verified">verified</span>
+</div>
+<span class="text-[10px] font-bold tracking-tighter uppercase text-outline">ASSURANCE</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Audit &amp; Assurance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">Rigorous financial verification processes to ensure transparency, compliance, and investor confidence.</p>
+<div class="accordion-item">
+<button class="accordion-trigger w-full flex justify-between items-center py-3 border-t border-outline-variant/30 text-primary font-label-md text-label-md" onclick="toggleAccordion(this)">
+                        Detailed Scope
+                        <span class="material-symbols-outlined rotate-icon transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<ul class="space-y-2 py-4 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+<li>Statutory &amp; Internal Audits</li>
+<li>Stock &amp; Forensic Audits</li>
+<li>Due Diligence Reports</li>
+<li>Management Audits</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Business Valuation -->
+<div class="glass-card p-8 rounded-xl flex flex-col h-full" data-category="Consultancy">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="trending_up">trending_up</span>
+</div>
+<span class="text-[10px] font-bold tracking-tighter uppercase text-outline">BUSINESS VALUATION</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Business Valuation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">Accurate enterprise valuation services for M&amp;A, fund-raising, and internal restructuring purposes.</p>
+<div class="accordion-item">
+<button class="accordion-trigger w-full flex justify-between items-center py-3 border-t border-outline-variant/30 text-primary font-label-md text-label-md" onclick="toggleAccordion(this)">
+                        Detailed Scope
+                        <span class="material-symbols-outlined rotate-icon transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<ul class="space-y-2 py-4 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+<li>DCF &amp; Market Multiples</li>
+<li>Fair Value Assessments</li>
+<li>Intellectual Property Valuation</li>
+<li>Investment Advisory</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Accounting -->
+<div class="glass-card p-8 rounded-xl flex flex-col h-full" data-category="Accounting">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-secondary/10 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="data_exploration">data_exploration</span>
+</div>
+<span class="text-[10px] font-bold tracking-tighter uppercase text-outline">MANAGEMENT</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Accounting Services</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">Reliable bookkeeping and financial reporting solutions to keep your business records accurate and timely.</p>
+<div class="accordion-item">
+<button class="accordion-trigger w-full flex justify-between items-center py-3 border-t border-outline-variant/30 text-primary font-label-md text-label-md" onclick="toggleAccordion(this)">
+                        Detailed Scope
+                        <span class="material-symbols-outlined rotate-icon transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<ul class="space-y-2 py-4 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+<li>Cloud Bookkeeping (Xero/QuickBooks)</li>
+<li>Virtual CFO Services</li>
+<li>Financial Statement Preparation</li>
+<li>Payroll Management</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Section Grid (Bento Style) -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-md text-headline-md text-primary mb-12 text-center">Beyond Standard Services</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-gutter h-auto md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 glass-card rounded-xl p-10 flex flex-col justify-end relative overflow-hidden group">
+<div class="absolute inset-0 -z-10 bg-primary/5 group-hover:bg-primary/10 transition-colors"></div>
+<div class="absolute inset-0 -z-20 opacity-20 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 bg-cover bg-center" data-alt="A professional accountant working in a high-end, minimalist corporate office with large glass windows overlooking a city skyline. The lighting is bright and airy, emphasizing a light-mode aesthetic with clean lines and premium materials like marble and walnut." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9IcpsDNZqrgog2IOgz2yMebUTMLcJkIb1o4bXpfabpTNKr74pBQ5tk2q-avmpCL58hmcIpQ5cUkbluDEL8Va4L25ZLNiAi-TJN4vREsIjfPJv8qGwjAuUjD2li1fHu3539YTbN_5vzYhhqGHwUfxz-U1XVtjZjT-L903SLulnIPwyBRRmzM4BHi10ww17kNcSGrU3-KQ15_3VqVKLfgVuCZRUHzq8yQu0waKPPvmH6s8GPHpGBD_xu1s-CR0YpiIYezwzTf5QjYaY')"></div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Strategic Corporate Advisory</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Our senior partners provide direct mentorship for complex mergers, debt restructuring, and IPO readiness assessments.</p>
+</div>
+<div class="md:col-span-2 glass-card rounded-xl p-8 flex items-center space-x-6">
+<div class="flex-shrink-0 p-4 bg-secondary-fixed-dim/20 rounded-full">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="gavel">gavel</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-1">LEGAL REPRESENTATION</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Defense and representation in front of ITAT, NCLT, and GST Appellate authorities.</p>
+</div>
+</div>
+<div class="md:col-span-1 glass-card rounded-xl p-8 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="public">public</span>
+<h4 class="font-label-md text-label-md text-primary">Cross-Border Taxation</h4>
+</div>
+<div class="md:col-span-1 glass-card rounded-xl p-8 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="security">security</span>
+<h4 class="font-label-md text-label-md text-primary">Risk Mitigation</h4>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap px-margin-desktop">
+<div class="max-w-container-max mx-auto bg-primary rounded-2xl p-12 md:p-24 relative overflow-hidden text-center">
+<div class="absolute inset-0 opacity-10">
+
+</div>
+<h2 class="font-display-lg text-display-lg text-on-primary mb-8 max-w-3xl mx-auto">Ready to elevate your financial strategy?</h2>
+<p class="font-body-lg text-body-lg text-on-primary/80 mb-12 max-w-xl mx-auto">Join the ranks of high-net-worth individuals and corporate giants who trust us with their legacy.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-secondary-fixed-dim text-on-primary-fixed px-10 py-4 rounded-lg font-bold hover:scale-105 transition-transform">
+                    Schedule a Meeting
+                </button>
+<button class="border border-secondary-fixed-dim text-secondary-fixed-dim px-10 py-4 rounded-lg font-bold hover:bg-secondary-fixed-dim/10 transition-colors">
+                    Download Service Brochure
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-fixed full-width pt-section-gap pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-headline-md text-headline-md text-secondary-fixed">Professional CA</div>
+<p class="font-body-md text-body-md text-on-primary/70">Delivering excellence in taxation, auditing, and corporate advisory with absolute precision and discretion since 1998.</p>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary/80 hover:text-secondary transition-colors font-body-md text-body-md" href="#">Home</a></li>
+<li><a class="text-on-primary/80 hover:text-secondary transition-colors font-body-md text-body-md" href="#">About Us</a></li>
+<li><a class="text-secondary-fixed font-body-md text-body-md" href="#">Our Services</a></li>
+<li><a class="text-on-primary/80 hover:text-secondary transition-colors font-body-md text-body-md" href="#">Latest Blog</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Newsletter</h4>
+<p class="font-body-md text-body-md text-on-primary/70 mb-4">Stay updated with the latest fiscal policies.</p>
+<form class="flex gap-2">
+<input class="bg-white/10 border-white/20 rounded-lg px-4 py-2 flex-grow text-white placeholder:text-white/40 focus:ring-secondary-fixed" placeholder="Email" type="email"/>
+<button class="p-2 bg-secondary-fixed text-primary rounded-lg">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</form>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-6">Contact Details</h4>
+<ul class="space-y-4 font-body-md text-body-md text-on-primary/70">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="location_on">location_on</span>
+                        12th Floor, Corporate Heights, BKC, Mumbai
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="mail">mail</span>
+                        contact@professionalca.com
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="call">call</span>
+                        +91 22 4567 8900
+                    </li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-20 pt-8 border-t border-white/10 text-center font-caption text-caption text-on-primary/50">
+            © 2024 Professional CA Website. Developed by Vinay Sahu.
+        </div>
+</footer>
+<script>
+        // Search Functionality
+        const searchInput = document.getElementById('serviceSearch');
+        const serviceCards = document.querySelectorAll('#servicesGrid > div');
+
+        searchInput.addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            serviceCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const category = card.getAttribute('data-category').toLowerCase();
+                const description = card.querySelector('p').textContent.toLowerCase();
+                
+                if (title.includes(term) || category.includes(term) || description.includes(term)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Accordion Toggle
+        function toggleAccordion(button) {
+            const item = button.closest('.accordion-item');
+            const isActive = item.classList.contains('accordion-active');
+            
+            // Close others if needed (optional)
+            // document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('accordion-active'));
+
+            if (!isActive) {
+                item.classList.add('accordion-active');
+            } else {
+                item.classList.remove('accordion-active');
+            }
+        }
+
+        // Atmosphere Effect: Gentle parallax on glass cards based on mouse move
+        document.addEventListener('mousemove', (e) => {
+            const cards = document.querySelectorAll('.glass-card');
+            const x = (window.innerWidth / 2 - e.pageX) / 50;
+            const y = (window.innerHeight / 2 - e.pageY) / 50;
+            
+            // Only apply a very subtle shift to the cards in the hero/grid for depth
+            // cards.forEach(card => {
+            //     card.style.transform = `translate(${x}px, ${y}px)`;
+            // });
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when a link is clicked
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body></html>

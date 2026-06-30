@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | Sterling &amp; Co. Chartered Accountants</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#040606",
+                    "surface-dim": "#d9dadb",
+                    "primary-fixed-dim": "#afc8f0",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "outline": "#74777f",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "inverse-surface": "#2e3132",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#c4c6cf",
+                    "on-background": "#191c1d",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary-container": "#fed65b",
+                    "primary-container": "#001f3f",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#6f88ad",
+                    "on-primary-fixed": "#001c3a",
+                    "tertiary-container": "#1d1f1f",
+                    "background": "#f8f9fa",
+                    "secondary": "#735c00",
+                    "primary-fixed": "#d4e3ff",
+                    "primary": "#000613",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#ffe088",
+                    "on-secondary-fixed": "#241a00",
+                    "on-surface": "#191c1d",
+                    "on-secondary-container": "#745c00",
+                    "on-tertiary-container": "#858687",
+                    "inverse-primary": "#afc8f0",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#476083",
+                    "on-surface-variant": "#43474e",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "gutter": "32px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .glass-card:hover {
+            border: 1px solid rgba(212, 175, 55, 1);
+            transform: translateY(-8px);
+            box-shadow: 0 8px 32px 0 rgba(0, 31, 63, 0.08);
+        }
+        .parallax-container {
+            overflow: hidden;
+            position: relative;
+        }
+        .parallax-img {
+            transition: transform 0.6s cubic-bezier(0.33, 1, 0.68, 1);
+            scale: 1.1;
+        }
+        .parallax-container:hover .parallax-img {
+            transform: scale(1.05) translateY(-10px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-filter {
+            background-color: #000613;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopNavBar -->
+<nav class="bg-white/70 backdrop-blur-xl font-label-md text-label-md uppercase tracking-widest docked full-width top-0 sticky shadow-[0_8px_32px_0_rgba(0,31,63,0.08)] flex justify-between items-center px-margin-desktop py-4 w-full z-50">
+<div class="font-display-lg text-headline-sm text-primary tracking-tight">Sterling &amp; Co.</div>
+<button id="mobile-menu-btn" class="lg:hidden text-primary text-2xl cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div id="nav-menu" class="hidden lg:flex items-center gap-8 absolute lg:static top-16 left-0 right-0 bg-white/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none flex-col lg:flex-row p-6 lg:p-0 shadow-lg lg:shadow-none z-40">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="testimonials.html">Testimonials</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-DEFAULT font-label-md hover:bg-secondary transition-all duration-300 active:scale-95">Book Consultation</button>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<!-- Header Section -->
+<header class="max-w-3xl mb-16">
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-label-md rounded-lg mb-4">OUR LEGACY</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Firm Archives</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Explore the meticulous environment, our dedicated partners, and the milestones that define Sterling &amp; Co.'s commitment to financial excellence.</p>
+</header>
+<!-- Gallery Filters -->
+<div class="flex flex-wrap gap-4 mb-12" id="filter-container">
+<button class="filter-btn active-filter px-6 py-2 border border-primary text-label-md tracking-wider transition-all duration-300" data-filter="all">ALL</button>
+<button class="filter-btn px-6 py-2 border border-outline-variant text-label-md tracking-wider hover:border-primary transition-all duration-300" data-filter="office">OFFICE</button>
+<button class="filter-btn px-6 py-2 border border-outline-variant text-label-md tracking-wider hover:border-primary transition-all duration-300" data-filter="team">TEAM</button>
+<button class="filter-btn px-6 py-2 border border-outline-variant text-label-md tracking-wider hover:border-primary transition-all duration-300" data-filter="events">EVENTS</button>
+<button class="filter-btn px-6 py-2 border border-outline-variant text-label-md tracking-wider hover:border-primary transition-all duration-300" data-filter="certificates">CERTIFICATES</button>
+</div>
+<!-- Bento Grid Gallery -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter" id="gallery-grid">
+<!-- Item 1: Office (Large) -->
+<div class="md:col-span-8 gallery-item" data-category="office">
+<div class="glass-card group cursor-pointer h-full relative">
+<div class="parallax-container h-[500px]">
+<img class="parallax-img w-full h-full object-cover" data-alt="A high-end, contemporary corporate office interior for a prestigious accounting firm. The space features floor-to-ceiling glass walls, polished marble floors, and deep navy blue accent furniture. Soft, natural sunlight streams through large windows, highlighting golden metallic details on the desks. The atmosphere is quiet, professional, and exudes an air of established luxury and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvnK-mMkLAeNBsy09PRZRBM3WS5lErvv5RUUr6bLFrTx6wBin8j2SovKsrPOyGt2u9NC1XjDUrtB9Q_sn-YDppTKdT26l3rGSmBGtzjqp2YWLT1LUQnmHEJm-AiTR9yrDJfmUb9VOb7vVzACYH3PxfPpCQnCenpll-By9H_RLRCgZhRXT0cwYBEUeoOpDIMqBo1vpXNkJpvF6JNcJNXpg0oRKlvu3N_qqVcG1EcQZDVYwgWA-BHDFUc9pyWF6HCU-gxtw2E4A3X667"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Main Headquarters</h3>
+<p class="font-body-md text-on-surface-variant">The heart of our operations, where heritage meets modern efficiency.</p>
+</div>
+</div>
+</div>
+<!-- Item 2: Team (Tall) -->
+<div class="md:col-span-4 gallery-item" data-category="team">
+<div class="glass-card group cursor-pointer h-full">
+<div class="parallax-container h-[650px]">
+<img class="parallax-img w-full h-full object-cover" data-alt="A professional group portrait of diverse, senior corporate executives in a high-stakes financial boardroom. The subjects are dressed in sharp, tailored navy and charcoal suits, conveying confidence and expertise. The lighting is sophisticated, with soft rim lighting that separates them from the dark, wood-paneled background. The overall mood is authoritative, trustworthy, and reflects a high-net-worth service environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQaIhgp9TaWHh8uefDPLNAqsL9ibOxCxXF1TEVNeYc1ceh19Qla7g4B5hDZsFc6XYH6OTP-7lxDxJKEH5Ee4jE5QJ56q7csrzbuO3HkAuixs2ZtyJYiZVoCXOTlOmfpIKiFEMa4zvPRX1uxnpLF4GbuIdl2Vf_qIJIgdETfjtZzeGeTACE5yr2eFZuoTySaDH0pPH1vSYmWN9xY-8KmmzeoNPTUiJ_opmlCKYoLQfFn7HU4lO0eecmYl1EJ6GNCc86kERXHCtnCocD"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">The Advisory Board</h3>
+<p class="font-body-md text-on-surface-variant">Decades of collective financial wisdom.</p>
+</div>
+</div>
+</div>
+<!-- Item 3: Certificates -->
+<div class="md:col-span-4 gallery-item" data-category="certificates">
+<div class="glass-card group cursor-pointer h-full">
+<div class="parallax-container h-[400px]">
+<img class="parallax-img w-full h-full object-cover" data-alt="A close-up, elegant shot of a framed professional accounting certificate hanging on a textured, light gray office wall. The frame is a thin, brushed gold metal that catches the light. The document is printed on heavy, off-white parchment with intricate security borders and an official embossed gold seal. The lighting is focused and warm, emphasizing the prestige and authenticity of the credential." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfOC0ZDcq0iYG2Qvgo96vbwk_KOdyRvHmO6XhtDAIVwYhFKT7X7DA8et6dKYHNPJu-lKrq_aGLWcfLcUbkLC9DLpUHEvYDk8QbhBpFc-FLtH1oiCphVL1TkN6RXyGL5Rg31C8U7TmW4EBZxgCZyBtFdo7LH2L2Vvpdck7Kip76X1epR15gKMgnrZ0o3IrSkct2-J-6c1-3U3fzJBhPAnGyuR4qfA3F4_EOB2rkLbkI1xRkFwFnTroWsmqGx_X8Yvp4Z1x3SvCNF56M"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">ISO 9001:2024</h3>
+<p class="font-body-md text-on-surface-variant">Upholding the highest international standards.</p>
+</div>
+</div>
+</div>
+<!-- Item 4: Events -->
+<div class="md:col-span-8 gallery-item" data-category="events">
+<div class="glass-card group cursor-pointer h-full">
+<div class="parallax-container h-[400px]">
+<img class="parallax-img w-full h-full object-cover" data-alt="A sophisticated evening corporate gala event held in a grand, historic hall with high vaulted ceilings. Long tables are decorated with navy blue linens, gold chargers, and crystal glassware. Professionals are engaged in deep conversation, their faces partially obscured by the soft, warm ambient glow of chandeliers and candlelight. The scene is elegant, high-profile, and suggests a community of high-net-worth influence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3aVuTTlBuhwRWTNP3T3zlE1smXZemWxrqKC5iphDmWvdO7fB_Amz8EH6TKksasAwYy-l9UxV1JPOrILYMNg2akpzO-06ngWbIxuuCpFJ_Xsm75Nn1SFz9Rj7MrZCogQLCE1f-9qPZtQudGbT_3NkhhcUl2nQhdrlUV3nIxstlC5pf91imN7Qgor2WhteOUXotR1_cIjym2IQR5caX3gXYUPI87A9dEJsbY0wzP6lP5y_9AczRozuNlXx-Z7Sg9q9jEFa-R3zDe6Bj"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Annual Economic Forum</h3>
+<p class="font-body-md text-on-surface-variant">Hosting global leaders for strategic dialogue.</p>
+</div>
+</div>
+</div>
+<!-- Item 5: Office (Small) -->
+<div class="md:col-span-6 gallery-item" data-category="office">
+<div class="glass-card group cursor-pointer h-full">
+<div class="parallax-container h-[350px]">
+<img class="parallax-img w-full h-full object-cover" data-alt="A minimalist, high-tech private consultation room within a modern financial firm. A sleek, circular dark oak table sits in the center with two ergonomically designed navy leather chairs. A large digital screen on the wall displays clean, gold-tinted financial charts and data visualizations. The lighting is soft and recessed, creating a private, secure, and highly focused environment for confidential meetings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpHZSc9tvV5HG1uVqhO5YBR50lDGRlCrzxs7qYtYPiR3sktKF--ea5-kbdFezDMRgX_UdXrXjpEOl_eNS-8DsGjV6502ipjSigieYe3FVd7udsdYr9Yu1Ak1f6Y42jYXYxuSA4GF-9maN5sznV0Lcr-yUPX862DIJkGGFVWTnOQD6-CSIfIgm0UTcoFyX7Ghb8RZVPj3ivVUVwG2QA8xzO4zCjjVewE9jBUfCCk5aX5uzSd3RsSNVhZEiovyL9hdPoG3iJl9oLtOze"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Private Consultation Suite</h3>
+<p class="font-body-md text-on-surface-variant">Confidential spaces designed for strategic planning.</p>
+</div>
+</div>
+</div>
+<!-- Item 6: Team (Portrait) -->
+<div class="md:col-span-6 gallery-item" data-category="team">
+<div class="glass-card group cursor-pointer h-full">
+<div class="parallax-container h-[350px]">
+<img class="parallax-img w-full h-full object-cover" data-alt="A candid, high-quality photograph of two corporate professionals collaborating over a tablet in a bright, airy office lounge. One professional is pointing at a complex financial model on the screen while the other listens intently. They are surrounded by modern, minimalist decor with accents of deep navy and gold. The atmosphere is energetic yet professional, capturing a moment of genuine expert collaboration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvhk7De_3XlBAs_dQcZJ6LYJtRLNZKN_a9yTRs-Vyigl8CXtX3rtMBF3UrqLr7xKo8mrbKC4T-AkkRomGEnb2oyaN9sXUy2A8BYdGPxKS9TYjWoAMsDcm9KxRISFW1EzPxM8Zven6JkBU6PIR8mlgyPO6bHaMKdGyz9W_1bNQmLF82iHD-a6vvCxekbx-zWyMhnIaahY7UPYuIR1cnvCiJVNc8nmLM1hlPE2yUld8GwIfadi7ADqF3r7TdaLxZBKDFUjZUiYsWXmXK"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-4xl">zoom_in</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Collaborative Spirit</h3>
+<p class="font-body-md text-on-surface-variant">Where collective expertise creates client value.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Lightbox Modal -->
+<div class="fixed inset-0 z-[100] bg-primary/95 hidden flex-col items-center justify-center p-4" id="lightbox">
+<button class="absolute top-8 right-8 text-white hover:text-secondary-fixed transition-colors" id="close-lightbox">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<div class="max-w-5xl w-full">
+<img alt="Gallery Image" class="w-full h-auto max-h-[819px] object-contain mb-6" id="lightbox-img" src=""/>
+<div class="text-white text-center">
+<h2 class="font-headline-md text-headline-md mb-2" id="lightbox-title"></h2>
+<p class="font-body-lg text-white/70" id="lightbox-desc"></p>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto text-on-primary">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-headline-md text-secondary-fixed mb-6">Sterling &amp; Co.</div>
+<p class="opacity-70 mb-6">Redefining wealth management through precision, transparency, and heritage.</p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed mb-6">Services</h4>
+<ul class="space-y-4 font-body-md text-on-primary/70">
+<li><a class="hover:text-on-primary transition-colors" href="#">Tax Advisory</a></li>
+<li><a class="hover:text-on-primary transition-colors" href="#">Audit &amp; Assurance</a></li>
+<li><a class="hover:text-on-primary transition-colors" href="#">Corporate Finance</a></li>
+<li><a class="hover:text-on-primary transition-colors" href="#">Wealth Management</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed mb-6">Company</h4>
+<ul class="space-y-4 font-body-md text-on-primary/70">
+<li><a class="hover:text-on-primary transition-colors" href="#">Firm Profile</a></li>
+<li><a class="hover:text-on-primary transition-colors" href="#">Office Locations</a></li>
+<li><a class="hover:text-on-primary transition-colors" href="#">Expertise</a></li>
+<li><a class="hover:text-on-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed mb-6">Contact</h4>
+<p class="text-on-primary/70 mb-2">One Financial Plaza, Suite 100</p>
+<p class="text-on-primary/70 mb-4">London, EC2V 6AA</p>
+<a class="text-secondary-fixed font-bold" href="mailto:contact@sterling-co.com">contact@sterling-co.com</a>
+</div>
+</div>
+<div class="border-t border-outline-variant/10 py-8 px-margin-desktop text-center text-on-primary/40 text-caption">
+            © 2024 Sterling &amp; Co. Chartered Accountants. All rights reserved.
+        </div>
+</footer>
+<script>
+        // Filtering Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update button state
+                filterBtns.forEach(b => b.classList.remove('active-filter', 'border-primary'));
+                filterBtns.forEach(b => b.classList.add('border-outline-variant'));
+                btn.classList.add('active-filter', 'border-primary');
+                btn.classList.remove('border-outline-variant');
+
+                const filter = btn.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.classList.remove('hidden');
+                        setTimeout(() => item.style.opacity = '1', 10);
+                    } else {
+                        item.style.opacity = '0';
+                        setTimeout(() => item.classList.add('hidden'), 300);
+                    }
+                });
+            });
+        });
+
+        // Lightbox Logic
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxTitle = document.getElementById('lightbox-title');
+        const lightboxDesc = document.getElementById('lightbox-desc');
+        const closeLightbox = document.getElementById('close-lightbox');
+
+        document.querySelectorAll('.gallery-item .glass-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const img = card.querySelector('img');
+                const title = card.querySelector('h3').innerText;
+                const desc = card.querySelector('p').innerText;
+
+                lightboxImg.src = img.src;
+                lightboxTitle.innerText = title;
+                lightboxDesc.innerText = desc;
+                lightbox.classList.remove('hidden');
+                lightbox.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        // Close lightbox
+        closeLightbox.addEventListener('click', () => {
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        });
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when a link is clicked
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script></script></body></html>

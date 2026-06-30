@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Video Gallery | Sterling &amp; Co. Chartered Accountants</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#040606",
+                    "surface-dim": "#d9dadb",
+                    "primary-fixed-dim": "#afc8f0",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "outline": "#74777f",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "inverse-surface": "#2e3132",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#c4c6cf",
+                    "on-background": "#191c1d",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary-container": "#fed65b",
+                    "primary-container": "#001f3f",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#6f88ad",
+                    "on-primary-fixed": "#001c3a",
+                    "tertiary-container": "#1d1f1f",
+                    "background": "#f8f9fa",
+                    "secondary": "#735c00",
+                    "primary-fixed": "#d4e3ff",
+                    "primary": "#000613",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#ffe088",
+                    "on-secondary-fixed": "#241a00",
+                    "on-surface": "#191c1d",
+                    "on-secondary-container": "#745c00",
+                    "on-tertiary-container": "#858687",
+                    "inverse-primary": "#afc8f0",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#476083",
+                    "on-surface-variant": "#43474e",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "gutter": "32px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .video-card-glow {
+            box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .video-card-glow:hover {
+            box-shadow: 0 10px 40px -10px rgba(212, 175, 55, 0.15);
+            transform: translateY(-8px);
+        }
+        .mesh-gradient-bg {
+            background-color: #000613;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(212, 175, 55, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(111, 136, 173, 0.08) 0px, transparent 50%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- Top Navigation -->
+<nav class="bg-white/70 dark:bg-primary/70 backdrop-blur-xl font-label-md text-label-md uppercase tracking-widest docked full-width top-0 sticky shadow-[0_8px_32px_0_rgba(0,31,63,0.08)] flex justify-between items-center px-margin-desktop py-4 w-full z-50">
+<div class="font-display-lg text-headline-sm text-primary dark:text-primary-fixed tracking-tight normal-case">Sterling &amp; Co.</div>
+<button id="mobile-menu-btn" class="lg:hidden text-primary text-2xl cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div id="nav-menu" class="hidden lg:flex gap-8 absolute lg:static top-16 left-0 right-0 bg-white/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none flex-col lg:flex-row p-6 lg:p-0 shadow-lg lg:shadow-none z-40">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="text-primary border-b-2 border-secondary-container pb-1" href="videos.html">Videos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="testimonials.html">Testimonials</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded transition-transform duration-200 active:scale-95 font-label-md">
+            Book Consultation
+        </button>
+</nav>
+<!-- Hero Section -->
+<header class="relative py-section-gap mesh-gradient-bg overflow-hidden">
+
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10 text-center">
+<span class="inline-block px-4 py-1 bg-secondary-fixed/10 text-secondary border border-secondary/20 rounded-full text-caption uppercase tracking-widest mb-6">Expert Insights</span>
+<h1 class="font-display-lg text-display-lg text-white mb-6">Visual Intelligence</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-2xl mx-auto opacity-80">
+                A curated library of strategic financial guidance, tax optimization frameworks, and corporate success stories designed for the discerning professional.
+            </p>
+</div>
+</header>
+<!-- Filter Bar -->
+<div class="bg-white border-b border-outline-variant/30 sticky top-[72px] z-40">
+<div class="max-w-container-max mx-auto px-margin-desktop flex items-center justify-center space-x-12 py-6 overflow-x-auto no-scrollbar">
+<button class="category-btn text-primary font-label-md border-b-2 border-secondary-fixed whitespace-nowrap" onclick="filterVideos('all')">All Media</button>
+<button class="category-btn text-on-surface-variant hover:text-primary transition-colors font-label-md whitespace-nowrap" onclick="filterVideos('tax')">Tax Explainers</button>
+<button class="category-btn text-on-surface-variant hover:text-primary transition-colors font-label-md whitespace-nowrap" onclick="filterVideos('testimonials')">Client Testimonials</button>
+<button class="category-btn text-on-surface-variant hover:text-primary transition-colors font-label-md whitespace-nowrap" onclick="filterVideos('insights')">Expert Insights</button>
+</div>
+</div>
+<!-- Gallery Grid -->
+<main class="max-w-container-max mx-auto px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="video-grid">
+<!-- Video Card 1 -->
+<div class="video-card group relative cursor-pointer video-card-glow" data-category="tax" onclick="openModal('Global Tax Reform 2024')">
+<div class="aspect-video relative overflow-hidden rounded-lg bg-primary mb-6">
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-500 z-10"></div>
+<div class="bg-cover bg-center w-full h-full scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="A cinematic, high-end professional office setting with soft warm lighting. A polished wooden desk features a premium laptop and a legal-sized document folder. The background is a blurred cityscape through large glass windows, maintaining a sophisticated deep navy and gold professional aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3Vu2UOrnsGTRsC_Au3kQAAl4zvtld7CnFZGQzlSQvCRB2kzhUB6w_eDFm9CXIT7gscLY43RcXgO0tbpjX6N0QljVivDw4rXf4Ecq0j7qyWr0sKrA-SUqauAWI1IFIZQWW0j4NqJavn-BXKm-zCXbN9DdDJP2Bsax9iI14kkiQJomak8rQwLQ4qn-APBouvr-r8dzJF5aUrYD-_OapW5WAN8pEqmqPfBINO_ACKVW15Ex23s2wdFTWgmC28DNvNfEP2iI42N_9KH1A')"></div>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed text-primary flex items-center justify-center transition-all duration-300 group-hover:scale-110 shadow-xl">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-primary/80 backdrop-blur text-white text-[10px] font-bold px-2 py-1 rounded z-20">12:45</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-caption font-bold tracking-widest uppercase">Tax Explainers</span>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors duration-300">Navigating Global Tax Reform in 2024</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-2">An in-depth analysis of cross-border tax implications for multinational entities in the upcoming fiscal year.</p>
+</div>
+</div>
+<!-- Video Card 2 -->
+<div class="video-card group relative cursor-pointer video-card-glow" data-category="insights" onclick="openModal('Legacy Planning Strategies')">
+<div class="aspect-video relative overflow-hidden rounded-lg bg-primary mb-6">
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-500 z-10"></div>
+<div class="bg-cover bg-center w-full h-full scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="Close-up shot of a pair of designer fountain pens resting on a leather-bound journal. The scene is softly lit with side-lighting, highlighting textures of premium materials. Deep navy shadows and golden highlights dominate the frame, conveying a mood of legacy and meticulous financial planning." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkIh7AW3AsROotxxdGUPJKnZa1x5bhumZL1Iwek5F6DGVEW7IpCpQqBFj7eamMEX1KA__GRRgD9phaY5hDxBSpU4v-gKGAbQkn51K-dn2JhxdxTForafbFWBenCIofgv7-UpC5Kyr06GDC5efQl_IU2r1sq0NlvWX5IKvlCjCIK3GERhVAUOk0oOznpu0GGQfujc7jwZ43M2Q19z4vfMOmB98Ia2MHu19ENEZGQer-mCWCyGv1wnaGQdGtUfBIEzjGOlqAY5s0ofXN')"></div>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed text-primary flex items-center justify-center transition-all duration-300 group-hover:scale-110 shadow-xl">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-primary/80 backdrop-blur text-white text-[10px] font-bold px-2 py-1 rounded z-20">08:20</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-caption font-bold tracking-widest uppercase">Expert Insights</span>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors duration-300">Advanced Wealth &amp; Legacy Planning</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-2">Structuring your estate for multi-generational security while minimizing future tax exposure.</p>
+</div>
+</div>
+<!-- Video Card 3 -->
+<div class="video-card group relative cursor-pointer video-card-glow" data-category="testimonials" onclick="openModal('Corporate Success Case')">
+<div class="aspect-video relative overflow-hidden rounded-lg bg-primary mb-6">
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-500 z-10"></div>
+<div class="bg-cover bg-center w-full h-full scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="A modern glass-walled boardroom where a group of diverse professionals in tailored suits are engaged in a collaborative discussion. The lighting is bright yet atmospheric, with a clean white and navy blue color scheme. Refined corporate environment that feels transparent, trustworthy, and elite." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDEFxYwqhZcXXs97C3VpqEfv_cFE9UoW-nLAj35ZbyHzkcX3VXVFdqK7B6DsAlqiJjIxc9w7knL68CkudYzm4kZ9f0ZRv8DnnehKSQA2xcvC_P0HxturerJtphKZX21xT0lzi033rXbAdqlOKb3pAUTqEGQZhza0Wt8bYHCN6_QZ-pruR6Dup0-T0La9hpHJUs8__KTGgNyrvj4uWG7YSOpV2dFoMq6ngEi65Gp2bU0oWm40cXGHnqDsv0dKyqZ_XhcVMuHvPyRIoMR')"></div>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed text-primary flex items-center justify-center transition-all duration-300 group-hover:scale-110 shadow-xl">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-primary/80 backdrop-blur text-white text-[10px] font-bold px-2 py-1 rounded z-20">05:15</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-caption font-bold tracking-widest uppercase">Client Testimonials</span>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors duration-300">A Partner in Corporate Evolution</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-2">CEO Marcus Thorne discusses the strategic audit transformation that unlocked global expansion.</p>
+</div>
+</div>
+<!-- Video Card 4 -->
+<div class="video-card group relative cursor-pointer video-card-glow" data-category="tax" onclick="openModal('R&amp;D Tax Credits')">
+<div class="aspect-video relative overflow-hidden rounded-lg bg-primary mb-6">
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-500 z-10"></div>
+<div class="bg-cover bg-center w-full h-full scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="Futuristic laboratory setting with blue glowing data screens and high-tech equipment. The image is crisp and clean, utilizing a palette of deep navy and silver with golden highlights. Represents the intersection of innovation and financial intelligence in Research and Development." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_eOwnpGhmSb7EmEHa-H8ObWoDG17oXt1f-0Y2szPP1WXQTrP-pIo-_xK9rD2W4GkQL1yIGUEbIJU3RSdLE2hABPc48WOmxJjdecVWbWPinzfY45mTJD3y7y1z9AAsocMeG0swAoyws5Mqa3hKMKQjRdEujqVukC6BjqReirbt_ONAm-hX2singUSm3aM5aXClT2zlBk-XgX_Nq25ByROdafbm6zIyMgBlMHqTkmY18CaBkYlNaY89IJS42g1A87-3vIZ3NrSpRZY1')"></div>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed text-primary flex items-center justify-center transition-all duration-300 group-hover:scale-110 shadow-xl">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-primary/80 backdrop-blur text-white text-[10px] font-bold px-2 py-1 rounded z-20">10:30</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-caption font-bold tracking-widest uppercase">Tax Explainers</span>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors duration-300">Unlocking R&amp;D Tax Credits</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-2">How technology firms can maximize innovation incentives through rigorous financial documentation.</p>
+</div>
+</div>
+<!-- Video Card 5 -->
+<div class="video-card group relative cursor-pointer video-card-glow" data-category="insights" onclick="openModal('Market Volatility')">
+<div class="aspect-video relative overflow-hidden rounded-lg bg-primary mb-6">
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-500 z-10"></div>
+<div class="bg-cover bg-center w-full h-full scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="A wide-angle shot of a classic library with towering shelves of books and a single high-tech holographic globe in the center. The mood is scholarly yet progressive. Deep wood tones, navy fabrics, and golden holographic light create a sense of timeless wisdom meeting modern technology." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBMMUuTblcEG5U_Xnt5hc9AaPkz2R-q1quJUviPvGKFTGNSYAFMVXbGCqTAvUuBqQAeHvo73vOClTEXZHpsyLaeZT4rPJSwOA-tyf1d0WepKB8FdlSt_2hFvV3POprRlMwequhRwumjCX7B7SvK-GppPRAYovfrWljKrvb4tumDWAVlrUrF8YiaiwRtBBoNkL_fLXGeQK8DAB6Ww2uKodFqH4lB0GEsZi3RwbVnDsgonISjGRgA_-tSwFtLBrmY4MCnKUAlIIqSzU7-')"></div>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed text-primary flex items-center justify-center transition-all duration-300 group-hover:scale-110 shadow-xl">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-primary/80 backdrop-blur text-white text-[10px] font-bold px-2 py-1 rounded z-20">15:50</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-caption font-bold tracking-widest uppercase">Expert Insights</span>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors duration-300">Managing Market Volatility</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-2">Structural approaches to safeguarding corporate assets during periods of global economic flux.</p>
+</div>
+</div>
+<!-- Video Card 6 -->
+<div class="video-card group relative cursor-pointer video-card-glow" data-category="testimonials" onclick="openModal('Charitable Foundation')">
+<div class="aspect-video relative overflow-hidden rounded-lg bg-primary mb-6">
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors duration-500 z-10"></div>
+<div class="bg-cover bg-center w-full h-full scale-105 group-hover:scale-100 transition-transform duration-700" data-alt="A serene outdoor architectural shot of a modern philanthropic foundation building with clean lines and expansive glass reflecting a golden sunset. The atmosphere is peaceful and purposeful. The composition uses a minimalist aesthetic with a soft palette of whites, creams, and deep navy accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsQvCqc0If13MPSkygsAPUiMQN1DPVKEVGmQP7OFjGNsQ-KoIf-TP-Jifp-nPxYRVXNOlMoZBE0br530vRrnabD1Gf6liRm8rqqWqPcw_C4BWMN8C8VNXk7F6h1U_qdTXm1TWDrVvkkoaxp6n8Pi3BO6Bu2Z_M_wBYF7dde-hsUTDzOJGmwiIVycMNJrK_MHE2FAq4csROP8J98tDiWfQejCRn8DDs1fHbBZ-vnwGWCVN2mQztW21tB1dRmlxW2zylEYqvJoQUlgiM')"></div>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed text-primary flex items-center justify-center transition-all duration-300 group-hover:scale-110 shadow-xl">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-primary/80 backdrop-blur text-white text-[10px] font-bold px-2 py-1 rounded z-20">06:40</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-caption font-bold tracking-widest uppercase">Client Testimonials</span>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors duration-300">Philanthropy &amp; Compliance</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-2">How the Sterling &amp; Co. advisory team helped the Horizon Foundation achieve 100% regulatory transparency.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Call to Action -->
+<section class="bg-primary py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg text-white mb-8">Personalized Financial Directives</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-2xl mx-auto mb-10 opacity-80">
+                While our library offers foundational knowledge, true strategic excellence is tailored to your specific corporate or private profile.
+            </p>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-10 py-4 rounded-lg font-label-md uppercase tracking-widest hover:bg-secondary-container transition-all duration-300">
+                Request Private Briefing
+            </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-display-lg text-headline-md text-secondary-fixed mb-6">Sterling &amp; Co.</div>
+<p class="text-on-primary/70 font-body-md">Precision. Discretion. Heritage.</p>
+</div>
+<div>
+<h4 class="text-white font-label-md uppercase tracking-widest mb-6">Services</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Tax Advisory</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Audit &amp; Assurance</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Corporate Finance</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Wealth Management</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-label-md uppercase tracking-widest mb-6">Global</h4>
+<ul class="space-y-4">
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Office Locations</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">International Desks</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-label-md uppercase tracking-widest mb-6">Stay Informed</h4>
+<div class="flex gap-2">
+<input class="bg-white/5 border border-white/10 rounded px-4 py-2 text-white w-full focus:outline-none focus:border-secondary-fixed transition-colors" placeholder="Email" type="email"/>
+<button class="bg-secondary-fixed p-2 rounded text-primary"><span class="material-symbols-outlined">arrow_forward</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop py-8 border-t border-white/5 text-center md:text-left">
+<p class="text-on-primary/40 text-caption">© 2024 Sterling &amp; Co. Chartered Accountants. All rights reserved.</p>
+</div>
+</footer>
+<!-- Video Modal -->
+<div class="fixed inset-0 z-[100] hidden flex items-center justify-center p-margin-mobile" id="videoModal">
+<div class="absolute inset-0 bg-primary/95 backdrop-blur-md" onclick="closeModal()"></div>
+<div class="relative w-full max-w-5xl bg-white rounded-lg shadow-2xl overflow-hidden aspect-video group">
+<button class="absolute top-4 right-4 z-50 w-10 h-10 rounded-full bg-black/20 text-white flex items-center justify-center hover:bg-black/40 transition-colors" onclick="closeModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="w-full h-full flex items-center justify-center bg-black">
+<!-- Video Placeholder Content -->
+<div class="text-center">
+<div class="mb-4 inline-block animate-pulse">
+<span class="material-symbols-outlined text-8xl text-secondary-fixed" style="font-variation-settings: 'FILL' 1;">movie</span>
+</div>
+<h2 class="text-white font-headline-md text-headline-md" id="modalTitle">Video Title</h2>
+<p class="text-white/60 font-body-md mt-2">Loading high-definition stream...</p>
+</div>
+<!-- Real video element would go here -->
+</div>
+</div>
+</div>
+<script>
+        function filterVideos(category) {
+            const cards = document.querySelectorAll('.video-card');
+            const buttons = document.querySelectorAll('.category-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('text-primary', 'border-b-2', 'border-secondary-fixed');
+                btn.classList.add('text-on-surface-variant');
+            });
+
+            event.target.classList.add('text-primary', 'border-b-2', 'border-secondary-fixed');
+            event.target.classList.remove('text-on-surface-variant');
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                    card.classList.add('animate-fadeIn');
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function openModal(title) {
+            const modal = document.getElementById('videoModal');
+            const modalTitle = document.getElementById('modalTitle');
+            modalTitle.innerText = title;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('videoModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close on Esc key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when a link is clicked
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body></html>

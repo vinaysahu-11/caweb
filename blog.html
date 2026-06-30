@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Insights &amp; Perspectives | Sterling &amp; Co.</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#040606",
+                    "surface-dim": "#d9dadb",
+                    "primary-fixed-dim": "#afc8f0",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "outline": "#74777f",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "inverse-surface": "#2e3132",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#c4c6cf",
+                    "on-background": "#191c1d",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary-container": "#fed65b",
+                    "primary-container": "#001f3f",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#6f88ad",
+                    "on-primary-fixed": "#001c3a",
+                    "tertiary-container": "#1d1f1f",
+                    "background": "#f8f9fa",
+                    "secondary": "#735c00",
+                    "primary-fixed": "#d4e3ff",
+                    "primary": "#000613",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#ffe088",
+                    "on-secondary-fixed": "#241a00",
+                    "on-surface": "#191c1d",
+                    "on-secondary-container": "#745c00",
+                    "on-tertiary-container": "#858687",
+                    "inverse-primary": "#afc8f0",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#476083",
+                    "on-surface-variant": "#43474e",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "gutter": "32px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .glass-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 175, 55, 1);
+            box-shadow: 0 20px 40px rgba(0, 31, 63, 0.08);
+        }
+        .nav-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="docked full-width top-0 sticky bg-white/70 backdrop-blur-xl flex justify-between items-center px-margin-desktop py-4 w-full z-50 shadow-[0_8px_32px_0_rgba(0,31,63,0.08)]">
+<div class="font-display-lg text-headline-sm text-primary tracking-tight">Sterling &amp; Co.</div>
+<button id="mobile-menu-btn" class="lg:hidden text-primary text-2xl cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div id="nav-menu" class="hidden lg:flex gap-8 items-center absolute lg:static top-16 left-0 right-0 bg-white/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none flex-col lg:flex-row p-6 lg:p-0 shadow-lg lg:shadow-none z-40">
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-primary border-b-2 border-secondary-container pb-1" href="blog.html">Blog</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="services.html">Services</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="testimonials.html">Testimonials</a>
+</div>
+<button class="bg-primary-container text-white px-6 py-2 font-label-md text-label-md uppercase tracking-widest transition-transform duration-200 active:scale-95 hover:bg-primary">
+            Book Consultation
+        </button>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-24">
+<!-- Hero Section -->
+<header class="mb-section-gap max-w-3xl">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.2em] mb-4 block">Knowledge Hub</span>
+<h1 class="font-display-lg text-display-lg mb-6 leading-tight">Insights on Fiscal Strategy &amp; Asset Preservation</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Expert analysis from Sterling &amp; Co. advisors on the evolving landscape of international taxation, corporate governance, and wealth management.</p>
+</header>
+<!-- Insights Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Post 1 -->
+<article class="glass-card p-8 flex flex-col h-full group">
+<div class="mb-6 overflow-hidden aspect-[16/10]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional architectural photograph of a modern glass skyscraper reflecting a clear blue sky. The lighting is bright and high-key, emphasizing sharp lines and a clean corporate aesthetic. Soft shadows and a neutral color palette of steel blue and white convey a sense of institutional stability and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbOQUL0hfyS2JnXNCkQvxq31D06rRE83-yy5Fy94b-jaE5HRlfmsuKK08lmeVkDMaiu-OeU9v5b_nQhIMTAWszZlIoZ170o-HtZ5OxPQ47HucCPdXMuGwrGfW2Z-bEHLFuzC_Mv1dqoOxhR00p0vmNUnG09Z5VfuFQQCD4FK2hBv1kRACuEciWq3XnKKxQwLpaWDzaGSA8ZmUZxLAZqArHZ2ljQ-9JPIex0gTV-W9eyr-bSRVTXBvinpGqmYTENgwjdu9vmjMyGZCz"/>
+</div>
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-[10px] font-bold tracking-widest uppercase mb-4 w-fit">Tax Update</span>
+<h2 class="font-headline-sm text-headline-sm mb-4 leading-snug">Global Minimum Tax: Navigating the OECD Pillar Two Framework</h2>
+<p class="text-on-surface-variant mb-8 flex-grow">An in-depth analysis of how the 15% global minimum tax rate impacts multi-jurisdictional corporate structures and reporting requirements.</p>
+<a class="flex items-center gap-2 text-secondary font-bold group-hover:gap-4 transition-all duration-300" href="#">
+                    Read More <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</article>
+<!-- Post 2 -->
+<article class="glass-card p-8 flex flex-col h-full group">
+<div class="mb-6 overflow-hidden aspect-[16/10]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist overhead view of a fountain pen resting on a heavy-weight textured white document with subtle gold embossed details. The lighting is cinematic with deep navy shadows and soft golden highlights. The composition is clean and focused, symbolizing legal authority and meticulously crafted financial agreements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhKvs6XZmv2Rz42XHGhJoga-msI2eD44RFcQfiw7NvKE9WpM8T2pB03oAs3dGDHZkD4dTMXvJl1DYWex_VyFLvoUoyj8uElJiTjz7J1URyZTCgD1H8r6FtTkU_3Z5FDfZPB8eSE7dIyq4iietb68umsUSjP2rtYuASXwM0Hj-LWZ6g3kr8-Kqglo5YwtevKjVtTTrkbd5VX3BMjwpa-f74EG0LRF0V9qbpv9sb8pwP4ap0XmI0mFqIOFYnZxnBtcZaiXT3zHutcnry"/>
+</div>
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-[10px] font-bold tracking-widest uppercase mb-4 w-fit">Wealth Management</span>
+<h2 class="font-headline-sm text-headline-sm mb-4 leading-snug">The Evolution of Family Offices in the Digital Era</h2>
+<p class="text-on-surface-variant mb-8 flex-grow">How modern technology and blockchain-based asset tracking are reshaping the traditional structures of generational wealth preservation.</p>
+<a class="flex items-center gap-2 text-secondary font-bold group-hover:gap-4 transition-all duration-300" href="#">
+                    Read More <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</article>
+<!-- Post 3 -->
+<article class="glass-card p-8 flex flex-col h-full group">
+<div class="mb-6 overflow-hidden aspect-[16/10]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-concept digital rendering of a data visualization map, showing glowing white nodes and delicate golden connections across a dark navy landscape. The style is sophisticated and tech-forward, representing complex global financial networks and audit trails. The mood is one of profound clarity and technical mastery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8gyNxUL_tQyXXCylselq-_mN2jMidu2vFL54RTHvUfmCSXoh3IT4Y3bAJzZpg-4EnahyCVmchAWxc0hgNBSW3Lh8lgEP8BJEV8M55csRpc-4bxpcB9l8eoLsCxYaOnWYvJU8rNladjFB6yzTmtwigYhniL16DS2CkrhVZARxwNwJmnvz-qetZs8Tz0J0mSO_PDyHCIDEOdB1KgDcFFEWRgpwL8vy2pFE2W76m9Hii00TxedQ6XaK2ReMAp0QT8a1GzzjZLuw556Ng"/>
+</div>
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-[10px] font-bold tracking-widest uppercase mb-4 w-fit">Audit &amp; Assurance</span>
+<h2 class="font-headline-sm text-headline-sm mb-4 leading-snug">AI-Driven Audits: Enhancing Precision through Machine Learning</h2>
+<p class="text-on-surface-variant mb-8 flex-grow">Exploring the transition from sampling-based audits to comprehensive data-set analysis using proprietary Sterling algorithmic tools.</p>
+<a class="flex items-center gap-2 text-secondary font-bold group-hover:gap-4 transition-all duration-300" href="#">
+                    Read More <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</article>
+<!-- Middle Banner: Newsletter -->
+<div class="col-span-1 md:col-span-2 lg:col-span-3 py-12">
+<div class="relative bg-primary overflow-hidden p-12 md:p-20 text-center">
+<!-- Subtle Background Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="#D4AF37" stroke-width="0.5"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="font-display-lg text-headline-lg text-white mb-6">Stay Ahead of the Curve</h2>
+<p class="text-on-primary/70 mb-10 text-body-lg">Subscribe to our Quarterly Briefing for exclusive executive summaries on legislative changes and global economic trends.</p>
+<form class="flex flex-col md:flex-row gap-4">
+<input class="flex-grow bg-white/10 border-white/20 text-white placeholder:text-white/40 px-6 py-4 focus:ring-secondary focus:border-secondary transition-all outline-none" placeholder="Professional Email Address" type="email"/>
+<button class="bg-secondary text-primary font-bold px-10 py-4 uppercase tracking-widest hover:bg-secondary-fixed transition-colors" type="submit">
+                                Subscribe
+                            </button>
+</form>
+<p class="mt-6 text-[11px] text-white/30 uppercase tracking-[0.1em]">No solicitation. Absolute discretion guaranteed.</p>
+</div>
+</div>
+</div>
+<!-- Post 4 -->
+<article class="glass-card p-8 flex flex-col h-full group">
+<div class="mb-6 overflow-hidden aspect-[16/10]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene morning light filtering through high windows into a grand, minimalist library. Dark wood shelves meet clean white marble floors. The lighting creates a calm, studious atmosphere of heritage and quiet intelligence. The visual style is premium and editorial, emphasizing the lasting value of established knowledge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv4SogoYrx0S7S1K-C793tcQqmAiuvdddb8KHBQoSdj3eCPNIjolIZypjNzzAubYWHGcIvFa3x9qeBtcbknzs8uuhhsvX54CNc_w3BxFdJ5c12Y2p8U_BCd4t65bhViUJvlhMfIcTzgdxkSkQa9PdCpiRS4byzHMT2CcqmC3WEOppV_8LTP5IfDTOurs9laajuAYnk4HveGgtlwiW98lu2tjSmBaab3YvYPumxQf7rqtUemytCDXTMuzMq9ySgFrwejM-LLNDLCIBy"/>
+</div>
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-[10px] font-bold tracking-widest uppercase mb-4 w-fit">Corporate Finance</span>
+<h2 class="font-headline-sm text-headline-sm mb-4 leading-snug">The Mid-Market M&amp;A Landscape for Q3 2024</h2>
+<p class="text-on-surface-variant mb-8 flex-grow">Identifying undervalued sectors and the strategic importance of early-stage fiscal due diligence in cross-border acquisitions.</p>
+<a class="flex items-center gap-2 text-secondary font-bold group-hover:gap-4 transition-all duration-300" href="#">
+                    Read More <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</article>
+<!-- Post 5 -->
+<article class="glass-card p-8 flex flex-col h-full group">
+<div class="mb-6 overflow-hidden aspect-[16/10]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up shot of a high-end mechanical watch movement, intricate gears and springs working in perfect harmony. The palette is dominated by metallic silvers and deep navy reflections with gold accents. This imagery serves as a metaphor for the precision and synchronized complexity of professional accounting and auditing services." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6JsKITq59xJ1NZGfl60yED7J0HjOpu2HUtNH7_pMcla00QFlolDaj63-T3PvZYzHJzF6_5Z-PBOSbcmb0oFc4E_R8LKOS8Vl_j6ikWCpY8uGXBB7_UVHBrd0rQqXGG7Wqtj7gEQSQP7D9pC80EuDl3DKsvaK0hF8bDKRLN9Il_PtLHAf5NOt8usmtar_XlE8dQu_yLo7aOBZm7jWAKTChtHNzJukABvmQj_TGnYcnGmw8QB0wqNJcS2YaI8P18eh8b9nz2OP4DcPt"/>
+</div>
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-[10px] font-bold tracking-widest uppercase mb-4 w-fit">Regulatory Compliance</span>
+<h2 class="font-headline-sm text-headline-sm mb-4 leading-snug">AML/CFT: The Rising Cost of Non-Compliance</h2>
+<p class="text-on-surface-variant mb-8 flex-grow">Reviewing the latest enforcement actions and how to strengthen internal control frameworks to mitigate institutional risk.</p>
+<a class="flex items-center gap-2 text-secondary font-bold group-hover:gap-4 transition-all duration-300" href="#">
+                    Read More <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</article>
+<!-- Post 6 -->
+<article class="glass-card p-8 flex flex-col h-full group">
+<div class="mb-6 overflow-hidden aspect-[16/10]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide-angle shot of a minimalist board room in a high-rise building at dusk. The city lights below create a soft bokeh background through floor-to-ceiling windows. The room is dark with deep shadows, illuminated only by a soft ambient glow on a polished dark table. The mood is one of serious high-stakes deliberation and corporate leadership." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3W6Rtv16t64zivTd_qCcfT7n0oGPqcHgbO8W5zgzn99hh_6pqeSgHzNkMHWbZGDhvXMJh-cPRxqs4HWVFf_FhEpbjXnljn84u606DbrnPMhb500we5Bg47ipFUNrXtAtfxbF31fUsfikdgyqo5PJ8EoxmQGRQpSo-VXrchIDwa7scDLj1ACNcFJIFNNT5nk930t-MLgmTu1EX7tQHInrrSlMGcw_ZWdE2SOKdVqiuD403h8Ov_i3XliwYhzmQv1AUNqN5vXT_8XRF"/>
+</div>
+<span class="inline-block px-3 py-1 bg-primary/5 text-primary text-[10px] font-bold tracking-widest uppercase mb-4 w-fit">Estate Planning</span>
+<h2 class="font-headline-sm text-headline-sm mb-4 leading-snug">Philanthropy as a Strategic Pillar of Wealth</h2>
+<p class="text-on-surface-variant mb-8 flex-grow">Integrating charitable foundations and impact investing into long-term estate strategies for tax optimization and social legacy.</p>
+<a class="flex items-center gap-2 text-secondary font-bold group-hover:gap-4 transition-all duration-300" href="#">
+                    Read More <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-section-gap flex justify-center items-center gap-4">
+<button class="w-12 h-12 flex items-center justify-center rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<span class="font-label-md text-label-md">01 / 08</span>
+<button class="w-12 h-12 flex items-center justify-center rounded-full border border-primary text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-headline-md text-secondary-fixed mb-6">Sterling &amp; Co.</div>
+<p class="text-on-primary/70 font-body-md pr-8">Precision in advisory. Excellence in execution. Since 1924.</p>
+</div>
+<div>
+<h3 class="text-white font-label-md uppercase tracking-widest mb-6">Services</h3>
+<ul class="space-y-4">
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Tax Advisory</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Audit &amp; Assurance</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Corporate Finance</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Wealth Management</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-label-md uppercase tracking-widest mb-6">Quick Links</h3>
+<ul class="space-y-4">
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Office Locations</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Careers</a></li>
+<li><a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Client Portal</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-label-md uppercase tracking-widest mb-6">Connect</h3>
+<div class="flex gap-4 mb-8">
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">alternate_email</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">call</span>
+</a>
+</div>
+<p class="text-[11px] uppercase tracking-widest text-on-primary/50">Member of the Global Audit Alliance</p>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-white/10 text-center">
+<p class="text-on-primary/40 text-sm">© 2024 Sterling &amp; Co. Chartered Accountants. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Smooth scroll reveal effect for cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('article');
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.classList.add('opacity-100', 'translate-y-0');
+                            entry.target.classList.remove('opacity-0', 'translate-y-10');
+                        }, index * 100);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            cards.forEach(card => {
+                card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+                observer.observe(card);
+            });
+        });
+
+        // Simple form validation micro-interaction
+        const form = document.querySelector('form');
+        if(form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const btn = form.querySelector('button');
+                const originalText = btn.innerText;
+                btn.innerText = 'VERIFYING...';
+                btn.disabled = true;
+                
+                setTimeout(() => {
+                    btn.innerText = 'SUBSCRIBED';
+                    btn.classList.replace('bg-secondary', 'bg-green-600');
+                    btn.classList.add('text-white');
+                    form.querySelector('input').value = '';
+                    form.querySelector('input').placeholder = 'Welcome to the inner circle.';
+                }, 1500);
+            });
+        }
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when a link is clicked
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body></html>

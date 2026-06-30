@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FAQ | Sterling &amp; Co. Chartered Accountants</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary": "#040606",
+                    "surface-dim": "#d9dadb",
+                    "primary-fixed-dim": "#afc8f0",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "outline": "#74777f",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "inverse-surface": "#2e3132",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#c4c6cf",
+                    "on-background": "#191c1d",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-high": "#e7e8e9",
+                    "secondary-container": "#fed65b",
+                    "primary-container": "#001f3f",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9fa",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#6f88ad",
+                    "on-primary-fixed": "#001c3a",
+                    "tertiary-container": "#1d1f1f",
+                    "background": "#f8f9fa",
+                    "secondary": "#735c00",
+                    "primary-fixed": "#d4e3ff",
+                    "primary": "#000613",
+                    "on-primary-fixed-variant": "#2f486a",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#ffe088",
+                    "on-secondary-fixed": "#241a00",
+                    "on-surface": "#191c1d",
+                    "on-secondary-container": "#745c00",
+                    "on-tertiary-container": "#858687",
+                    "inverse-primary": "#afc8f0",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#476083",
+                    "on-surface-variant": "#43474e",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "gutter": "32px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease;
+        }
+        
+        .accordion-item.active .accordion-content {
+            max-height: 500px;
+            padding-bottom: 24px;
+        }
+
+        .accordion-item.active .icon-plus {
+            transform: rotate(45deg);
+            color: #735c00;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at 0% 0%, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 100% 100%, rgba(0, 31, 63, 0.03) 0%, transparent 50%);
+        }
+
+        ::selection {
+            background: #ffe088;
+            color: #241a00;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="docked full-width top-0 sticky flex justify-between items-center px-margin-desktop py-4 w-full z-50 bg-white/70 dark:bg-primary/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(0,31,63,0.08)]">
+<div class="font-display-lg text-headline-sm text-primary dark:text-primary-fixed tracking-tight">Sterling &amp; Co.</div>
+<button id="mobile-menu-btn" class="lg:hidden text-primary text-2xl cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div id="nav-menu" class="hidden lg:flex items-center gap-10 absolute lg:static top-16 left-0 right-0 bg-white/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none flex-col lg:flex-row p-6 lg:p-0 shadow-lg lg:shadow-none z-40">
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="about.html">About</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-primary border-b-2 border-secondary-container pb-1" href="faq.html">FAQ</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="testimonials.html">Testimonials</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded hover:bg-secondary-container hover:text-on-secondary-container transition-all duration-300 active:scale-95 font-label-md text-label-md uppercase tracking-wider">
+            Book Consultation
+        </button>
+</nav>
+<main class="relative hero-gradient min-h-screen">
+<!-- Header Section -->
+<section class="max-w-container-max mx-auto px-margin-desktop pt-24 pb-16">
+<div class="max-w-3xl">
+<div class="inline-block bg-secondary-fixed/20 text-on-secondary-fixed px-3 py-1 rounded-sm font-label-md text-[10px] tracking-widest uppercase mb-6">Support &amp; Guidance</div>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-6">Clarifying Your <span class="italic text-secondary">Financial Complexity</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Access expert insights on Taxation, Compliance, and Corporate Strategy. Our FAQ is designed to provide immediate clarity on common regulatory challenges.
+                </p>
+</div>
+</section>
+<!-- Category Tabs -->
+<section class="max-w-container-max mx-auto px-margin-desktop mb-12">
+<div class="flex flex-wrap gap-4 border-b border-outline-variant/30 pb-4">
+<button class="category-btn active font-label-md text-label-md uppercase tracking-widest px-6 py-2 bg-primary text-on-primary rounded-sm transition-all" onclick="filterCategory('all')">All Enquiries</button>
+<button class="category-btn font-label-md text-label-md uppercase tracking-widest px-6 py-2 text-on-surface-variant hover:bg-surface-container transition-all" onclick="filterCategory('taxation')">Taxation</button>
+<button class="category-btn font-label-md text-label-md uppercase tracking-widest px-6 py-2 text-on-surface-variant hover:bg-surface-container transition-all" onclick="filterCategory('gst')">GST Compliance</button>
+<button class="category-btn font-label-md text-label-md uppercase tracking-widest px-6 py-2 text-on-surface-variant hover:bg-surface-container transition-all" onclick="filterCategory('registration')">Company Registration</button>
+</div>
+</section>
+<!-- FAQ Content Grid -->
+<section class="max-w-container-max mx-auto px-margin-desktop pb-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Main Accordion Area -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Taxation Category -->
+<div class="faq-group taxation">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="w-8 h-[1px] bg-secondary"></span>
+                            Taxation Services
+                        </h3>
+<div class="glass-panel rounded-lg overflow-hidden space-y-0 shadow-sm border border-outline-variant/20">
+<div class="accordion-item border-b border-outline-variant/10 last:border-0 px-6 pt-6">
+<button class="flex justify-between items-center w-full text-left pb-6 group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-[18px] text-primary group-hover:text-secondary transition-colors">What are the key deadlines for Corporate Income Tax filing?</span>
+<span class="material-symbols-outlined icon-plus text-secondary-fixed-dim">add</span>
+</button>
+<div class="accordion-content">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                                        For domestic companies, the standard deadline for filing Income Tax Returns is October 31st of the assessment year if an audit is required. If no audit is required, the deadline is July 31st. We recommend initiating your documentation at least 45 days prior to ensure thorough review and accuracy.
+                                    </p>
+</div>
+</div>
+<div class="accordion-item border-b border-outline-variant/10 last:border-0 px-6 pt-6">
+<button class="flex justify-between items-center w-full text-left pb-6 group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-[18px] text-primary group-hover:text-secondary transition-colors">How does the new tax regime impact high-net-worth individuals?</span>
+<span class="material-symbols-outlined icon-plus text-secondary-fixed-dim">add</span>
+</button>
+<div class="accordion-content">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                                        The new tax regime offers lower slab rates but removes most exemptions (HRA, 80C, etc.). For HNWIs, the decision depends on existing investments and long-term financial goals. We provide a bespoke comparison analysis to determine which regime optimizes your effective tax rate.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- GST Category -->
+<div class="faq-group gst mt-12">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="w-8 h-[1px] bg-secondary"></span>
+                            GST Compliance
+                        </h3>
+<div class="glass-panel rounded-lg overflow-hidden space-y-0 shadow-sm border border-outline-variant/20">
+<div class="accordion-item border-b border-outline-variant/10 last:border-0 px-6 pt-6">
+<button class="flex justify-between items-center w-full text-left pb-6 group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-[18px] text-primary group-hover:text-secondary transition-colors">Who is mandatory required to register for GST?</span>
+<span class="material-symbols-outlined icon-plus text-secondary-fixed-dim">add</span>
+</button>
+<div class="accordion-content">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                                        Businesses with an annual turnover exceeding ₹40 Lakhs (for goods) or ₹20 Lakhs (for services) must register. However, inter-state suppliers and e-commerce operators have mandatory registration regardless of turnover.
+                                    </p>
+</div>
+</div>
+<div class="accordion-item border-b border-outline-variant/10 last:border-0 px-6 pt-6">
+<button class="flex justify-between items-center w-full text-left pb-6 group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-[18px] text-primary group-hover:text-secondary transition-colors">What is the process for Input Tax Credit (ITC) reversal?</span>
+<span class="material-symbols-outlined icon-plus text-secondary-fixed-dim">add</span>
+</button>
+<div class="accordion-content">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                                        ITC must be reversed if goods/services are used for non-business purposes or exempt supplies. This requires careful monthly reconciliation between GSTR-2B and your purchase register to avoid interest penalties for wrongful availment.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Registration Category -->
+<div class="faq-group registration mt-12">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="w-8 h-[1px] bg-secondary"></span>
+                            Company Registration
+                        </h3>
+<div class="glass-panel rounded-lg overflow-hidden space-y-0 shadow-sm border border-outline-variant/20">
+<div class="accordion-item border-b border-outline-variant/10 last:border-0 px-6 pt-6">
+<button class="flex justify-between items-center w-full text-left pb-6 group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-[18px] text-primary group-hover:text-secondary transition-colors">What is the difference between a Private Limited and an LLP?</span>
+<span class="material-symbols-outlined icon-plus text-secondary-fixed-dim">add</span>
+</button>
+<div class="accordion-content">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                                        A Private Limited Company is ideal for startups seeking venture capital, offering better scalability and stock options. An LLP is more suitable for professional services with lower compliance requirements and no Dividend Distribution Tax (DDT) implications.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar / CTA Area -->
+<div class="lg:col-span-4 space-y-8">
+<div class="glass-panel p-8 rounded-lg border border-secondary/20 sticky top-32">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">support_agent</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-4">Can't find your answer?</h4>
+<p class="font-body-md text-on-surface-variant mb-8">
+                            Our team of experts is available for personalized advisory sessions to discuss your unique financial landscape.
+                        </p>
+<a class="block text-center bg-primary text-on-primary py-4 rounded font-label-md uppercase tracking-widest hover:bg-secondary-container hover:text-on-secondary-container transition-all mb-4" href="#">
+                            Enquire Now
+                        </a>
+<div class="flex items-center gap-4 py-4 border-t border-outline-variant/20">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Professional headshot of a mature male chartered accountant in a charcoal grey tailored suit, standing in a brightly lit glass-walled modern boardroom. The lighting is soft and flattering, emphasizing a mood of elite professionalism and trust. The overall aesthetic is minimalist and high-end corporate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBczQ-ATJiHeplYBQRTaSAnjKdVeoROZc2azITnQ7mgn3ee_w5P6QHxlQwxA5qdvCPNBPaeVIfHZIKIY45Ca2K1b69EuaI4lNYGzeZCvnu6rTIL5RskfqMl5_SZhBLD5sLddrybOfJl3coSfssAHop1ttLLqKefScTQWdU0-uT9iQqfihx9ILXgr3FUCryEUgmVxItN78vQhpKlLe9dvhcLad3FJ0CnnzQ2yg-VCCt06p3fCXrAbzsYTUAiYdD-8-qoV9DxKTH-e62k"/>
+</div>
+<div>
+<div class="font-label-md text-primary">Senior Partner</div>
+<div class="text-caption text-on-surface-variant">+44 20 7946 0123</div>
+</div>
+</div>
+</div>
+<!-- Visual Accent Card -->
+<div class="relative rounded-lg overflow-hidden aspect-[4/5] shadow-xl group">
+<div class="absolute inset-0 bg-primary/40 group-hover:bg-primary/20 transition-all duration-700 z-10"></div>
+<div class="absolute inset-0" data-alt="A macro close-up of high-quality fountain pen nib resting on a pile of crisp financial documents and ledgers. The lighting is dramatic and moody, highlighting the texture of the paper and the reflective gold surface of the pen. The color palette is composed of deep navies, golds, and bright whites, reflecting an atmosphere of heritage and precision." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5FaZyTpFDGp6VGxZUo5VvvMPJwZksDDG7XKo1EjAXF8qDEVmZjL3RjJGFQeP28dj6hfgcXzF8Z1ftEf5Sc9KgzAXdFnW3WPT2UeyZ0oLiLZnpnrKpG4v2rgyN5_1rk5s9xxNCizTJH1T_X11ku7EEk_UGRZrQ59wh196ig_FzWfHb9dUlG91QgAJnM6CuYCNIYLnQsrhUR0g9O9oOjpspLtQMutUb-4ZGePpGVAnf40GY2Sub2oLQdiJ7kTdSw3OfsJIjIwE_DIXT')"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h5 class="font-headline-sm text-white mb-2">Heritage in Precision</h5>
+<p class="text-white/80 font-caption uppercase tracking-widest">Est. 1984</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container text-on-primary dark:text-on-tertiary-container border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-display-lg text-headline-md text-secondary-fixed">Sterling &amp; Co.</div>
+<p class="font-body-md text-on-primary/70 leading-relaxed">
+                    Chartered Accountants providing bespoke financial architecture and regulatory strategy for global entities.
+                </p>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-secondary-fixed uppercase tracking-widest">Advisory</h6>
+<nav class="flex flex-col gap-3">
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Tax Advisory</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Audit &amp; Assurance</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Corporate Finance</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-secondary-fixed uppercase tracking-widest">Firm</h6>
+<nav class="flex flex-col gap-3">
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Wealth Management</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Office Locations</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="space-y-6">
+<h6 class="font-label-md text-secondary-fixed uppercase tracking-widest">Connect</h6>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded border border-on-primary/20 flex items-center justify-center hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded border border-on-primary/20 flex items-center justify-center hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+<p class="font-caption text-on-primary/50">
+                    © 2024 Sterling &amp; Co. Chartered Accountants. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        function toggleAccordion(button) {
+            const item = button.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Close all other items
+            document.querySelectorAll('.accordion-item').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Open clicked item
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        }
+
+        function filterCategory(category) {
+            // Update active button style
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('bg-primary', 'text-on-primary', 'active');
+                btn.classList.add('text-on-surface-variant');
+            });
+            
+            const activeBtn = event.currentTarget;
+            activeBtn.classList.add('bg-primary', 'text-on-primary', 'active');
+            activeBtn.classList.remove('text-on-surface-variant');
+
+            // Show/Hide groups
+            const groups = document.querySelectorAll('.faq-group');
+            groups.forEach(group => {
+                group.style.display = 'none';
+                group.style.opacity = '0';
+                group.style.transform = 'translateY(20px)';
+                
+                if (category === 'all' || group.classList.contains(category)) {
+                    group.style.display = 'block';
+                    setTimeout(() => {
+                        group.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                        group.style.opacity = '1';
+                        group.style.transform = 'translateY(0)';
+                    }, 10);
+                }
+            });
+        }
+
+        // Add some subtle mouse-move background effect
+        document.addEventListener('mousemove', (e) => {
+            const panels = document.querySelectorAll('.glass-panel');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            panels.forEach(panel => {
+                panel.style.borderImage = `radial-gradient(circle at ${x * 100}% ${y * 100}%, rgba(212, 175, 55, 0.4), transparent) 1`;
+            });
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when a link is clicked
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body></html>

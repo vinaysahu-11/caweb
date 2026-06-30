@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing | Sterling &amp; Co. Chartered Accountants</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            transform: translateY(-12px);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            box-shadow: 0 20px 40px rgba(0, 31, 63, 0.08);
+        }
+        .gold-glow {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .premium-border {
+            border-image: linear-gradient(to right, transparent, rgba(212, 175, 55, 0.5), transparent) 1;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "inverse-on-surface": "#f0f1f2",
+                      "surface-variant": "#e1e3e4",
+                      "surface-container-highest": "#e1e3e4",
+                      "tertiary": "#040606",
+                      "surface-dim": "#d9dadb",
+                      "primary-fixed-dim": "#afc8f0",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-secondary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "outline": "#74777f",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "inverse-surface": "#2e3132",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#c4c6cf",
+                      "on-background": "#191c1d",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#e2e2e2",
+                      "surface": "#f8f9fa",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "surface-container-high": "#e7e8e9",
+                      "secondary-container": "#fed65b",
+                      "primary-container": "#001f3f",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#f8f9fa",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-container": "#edeeef",
+                      "on-primary-container": "#6f88ad",
+                      "on-primary-fixed": "#001c3a",
+                      "tertiary-container": "#1d1f1f",
+                      "background": "#f8f9fa",
+                      "secondary": "#735c00",
+                      "primary-fixed": "#d4e3ff",
+                      "primary": "#000613",
+                      "on-primary-fixed-variant": "#2f486a",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed": "#ffe088",
+                      "on-secondary-fixed": "#241a00",
+                      "on-surface": "#191c1d",
+                      "on-secondary-container": "#745c00",
+                      "on-tertiary-container": "#858687",
+                      "inverse-primary": "#afc8f0",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#476083",
+                      "on-surface-variant": "#43474e",
+                      "on-secondary-fixed-variant": "#574500"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "gutter": "32px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "label-md": ["Inter"],
+                      "display-lg": ["Playfair Display"],
+                      "headline-md": ["Playfair Display"],
+                      "headline-lg-mobile": ["Playfair Display"],
+                      "headline-sm": ["Playfair Display"],
+                      "body-md": ["Inter"],
+                      "caption": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Playfair Display"]
+              },
+              "fontSize": {
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="bg-white/70 backdrop-blur-xl font-label-md text-label-md uppercase tracking-widest docked full-width top-0 sticky shadow-[0_8px_32px_0_rgba(0,31,63,0.08)] flex justify-between items-center px-margin-desktop py-4 w-full z-50">
+<div class="font-display-lg text-headline-sm text-primary tracking-tight">Sterling &amp; Co.</div>
+<button id="mobile-menu-btn" class="lg:hidden text-primary text-2xl cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div id="nav-menu" class="hidden lg:flex items-center gap-8 absolute lg:static top-16 left-0 right-0 bg-white/95 lg:bg-transparent backdrop-blur-xl lg:backdrop-blur-none flex-col lg:flex-row p-6 lg:p-0 shadow-lg lg:shadow-none z-40">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="testimonials.html">Testimonials</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-DEFAULT font-label-md hover:bg-secondary transition-all duration-300 active:scale-95">
+            Book Consultation
+        </button>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<!-- Hero Section -->
+<header class="text-center mb-section-gap relative">
+<div class="absolute -top-20 left-1/2 -translate-x-1/2 w-full max-w-4xl opacity-10 pointer-events-none">
+
+</div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.3em] mb-4 block">Strategic Investments</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6">Investment in Precision</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Transparent advisory structures designed for global enterprises and discerning private clients.
+            </p>
+</header>
+<!-- Pricing Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 mb-section-gap">
+<!-- Tier 1: Starter -->
+<div class="glass-card p-10 flex flex-col h-full rounded-xl">
+<div class="mb-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Starter</h3>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-widest">Solopreneurs &amp; Startups</p>
+</div>
+<div class="mb-10">
+<span class="font-display-lg text-headline-lg text-primary">$499</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-auto">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Personal Tax Filing</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Quarterly GST/VAT Returns</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Cloud Accounting Setup</span>
+</li>
+<li class="flex items-start gap-3 opacity-30">
+<span class="material-symbols-outlined text-lg">remove_circle</span>
+<span class="font-body-md text-body-md">ROC Compliance</span>
+</li>
+</ul>
+<button class="mt-12 w-full py-4 border border-primary text-primary font-label-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+                    Get Started
+                </button>
+</div>
+<!-- Tier 2: Professional -->
+<div class="glass-card p-10 flex flex-col h-full rounded-xl">
+<div class="mb-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Professional</h3>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-widest">Growing SMEs</p>
+</div>
+<div class="mb-10">
+<span class="font-display-lg text-headline-lg text-primary">$1,299</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-auto">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Corporate Tax Strategy</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Monthly ROC Filing</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Audit Readiness Support</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Payroll Management</span>
+</li>
+</ul>
+<button class="mt-12 w-full py-4 border border-primary text-primary font-label-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+                    Get Started
+                </button>
+</div>
+<!-- Tier 3: Business (Recommended) -->
+<div class="glass-card gold-glow p-10 flex flex-col h-full rounded-xl border-secondary relative overflow-hidden ring-2 ring-secondary-fixed">
+<div class="absolute top-0 right-0 bg-secondary-fixed text-on-secondary-fixed font-label-md px-6 py-2 rounded-bl-xl uppercase tracking-tighter">
+                    Firm Choice
+                </div>
+<div class="mb-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Business</h3>
+<p class="font-caption text-caption text-secondary uppercase tracking-widest font-bold">Mature Enterprises</p>
+</div>
+<div class="mb-10">
+<span class="font-display-lg text-headline-lg text-primary">$3,499</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/mo</span>
+</div>
+<ul class="space-y-4 mb-auto">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-body-md text-body-md font-semibold">Statutory Audit</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-body-md text-body-md font-semibold">International Tax Planning</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-body-md text-body-md font-semibold">CFO Advisory (Quarterly)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-body-md text-body-md font-semibold">Corporate Governance</span>
+</li>
+</ul>
+<button class="mt-12 w-full py-4 bg-primary text-on-primary font-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all duration-300">
+                    Select Business
+                </button>
+</div>
+<!-- Tier 4: Enterprise -->
+<div class="glass-card p-10 flex flex-col h-full rounded-xl">
+<div class="mb-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Enterprise</h3>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-widest">Global Operations</p>
+</div>
+<div class="mb-10">
+<span class="font-display-lg text-headline-lg text-primary">Custom</span>
+</div>
+<ul class="space-y-4 mb-auto">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">M&amp;A Support &amp; Valuation</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Dedicated Partner Access</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">Forensic Auditing</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-body-md">White-Label Reports</span>
+</li>
+</ul>
+<button class="mt-12 w-full py-4 border border-primary text-primary font-label-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+                    Contact Us
+                </button>
+</div>
+</div>
+<!-- Custom Quote Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center py-section-gap border-t border-outline-variant/30">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Tailored Financial Infrastructure</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                    For institutions requiring bespoke compliance frameworks, we offer direct consultation with our lead partners to architect a service agreement that aligns with your fiscal objectives.
+                </p>
+<div class="space-y-6">
+<div class="flex gap-4 items-center">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Regulatory Precision</h4>
+<p class="font-caption text-caption text-on-surface-variant">Full adherence to international auditing standards.</p>
+</div>
+</div>
+<div class="flex gap-4 items-center">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined">shield_person</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Discretion Guaranteed</h4>
+<p class="font-caption text-caption text-on-surface-variant">Absolute privacy for high-net-worth individual profiles.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-10 rounded-xl shadow-[0_8px_40px_rgba(0,31,63,0.05)] border border-outline-variant/20">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase">Full Name</label>
+<input class="w-full border-outline-variant/40 rounded-DEFAULT focus:ring-secondary focus:border-secondary" placeholder="Alexander Sterling" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase">Company Email</label>
+<input class="w-full border-outline-variant/40 rounded-DEFAULT focus:ring-secondary focus:border-secondary" placeholder="alex@firm.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase">Service Requirement</label>
+<select class="w-full border-outline-variant/40 rounded-DEFAULT focus:ring-secondary focus:border-secondary">
+<option>Corporate Tax Advisory</option>
+<option>Statutory Audit</option>
+<option>M&amp;A Due Diligence</option>
+<option>Wealth Management</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase">Brief Overview</label>
+<textarea class="w-full border-outline-variant/40 rounded-DEFAULT focus:ring-secondary focus:border-secondary" placeholder="Describe your corporate structure..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-label-md hover:bg-secondary transition-all duration-300" type="submit">
+                        Request Confidential Consultation
+                    </button>
+</form>
+</div>
+</section>
+<!-- Comparison Table -->
+<section class="py-section-gap overflow-x-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary">Comparative Analysis</h2>
+</div>
+<table class="w-full border-collapse">
+<thead>
+<tr class="border-b-2 border-primary">
+<th class="py-6 text-left font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Feature Set</th>
+<th class="py-6 text-center font-label-md text-label-md uppercase tracking-wider">Starter</th>
+<th class="py-6 text-center font-label-md text-label-md uppercase tracking-wider">Professional</th>
+<th class="py-6 text-center font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Business</th>
+<th class="py-6 text-center font-label-md text-label-md uppercase tracking-wider">Enterprise</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<tr>
+<td class="py-6 font-body-md text-body-md text-primary font-medium">Income Tax Compliance</td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+</tr>
+<tr>
+<td class="py-6 font-body-md text-body-md text-primary font-medium">ROC Compliance &amp; Filing</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+</tr>
+<tr>
+<td class="py-6 font-body-md text-body-md text-primary font-medium">Internal Audit Support</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+</tr>
+<tr>
+<td class="py-6 font-body-md text-body-md text-primary font-medium">Transfer Pricing Reports</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center"><span class="material-symbols-outlined text-secondary">check</span></td>
+</tr>
+<tr>
+<td class="py-6 font-body-md text-body-md text-primary font-medium">Dedicated Relationship Manager</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center text-on-surface-variant/30">—</td>
+<td class="py-6 text-center font-label-md text-label-md">Priority</td>
+<td class="py-6 text-center font-label-md text-label-md">Executive</td>
+</tr>
+</tbody>
+</table>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary-container text-on-primary dark:text-on-tertiary-container border-t border-outline-variant/20 pt-section-gap pb-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-headline-md text-secondary-fixed mb-6">Sterling &amp; Co.</div>
+<p class="font-body-md text-on-primary/70 max-w-xs">
+                    Chartered Accountants providing global excellence in financial advisory and compliance.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed">Advisory</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Tax Advisory</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Audit &amp; Assurance</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Corporate Finance</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed">Firm</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Wealth Management</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Office Locations</a>
+<a class="text-on-primary/70 hover:text-on-primary transition-colors" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed">Stay Informed</h4>
+<div class="flex">
+<input class="bg-white/10 border-white/20 text-on-primary placeholder:text-on-primary/40 rounded-l-DEFAULT w-full" placeholder="Email" type="email"/>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-4 rounded-r-DEFAULT"><span class="material-symbols-outlined">arrow_forward</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-20 pt-8 border-t border-white/10 text-center font-caption text-caption text-on-primary/50">
+            © 2024 Sterling &amp; Co. Chartered Accountants. All rights reserved.
+        </div>
+</footer>
+<script>
+        // Micro-interactions for pricing cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const btn = card.querySelector('button');
+                if (btn && !btn.classList.contains('bg-primary')) {
+                    btn.classList.add('bg-secondary-fixed', 'text-on-secondary-fixed');
+                    btn.classList.remove('text-primary');
+                }
+            });
+            card.addEventListener('mouseleave', () => {
+                const btn = card.querySelector('button');
+                if (btn && !btn.classList.contains('bg-primary')) {
+                    btn.classList.remove('bg-secondary-fixed', 'text-on-secondary-fixed');
+                    btn.classList.add('text-primary');
+                }
+            });
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+            
+            // Close menu when a link is clicked
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body></html>
